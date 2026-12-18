@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sichuan Travel Articles & Guides | Sichuan Journey</title>
+  <meta name="description" content="Explore Sichuan travel articles and practical guides covering itineraries, seasonal travel, trip planning, culture, history and local food. Plan your Sichuan journey with confidence.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://sichuanjourney.com/travel-articles/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sichuan Travel Articles & Guides | Sichuan Journey">
+  <meta property="og:description" content="Explore practical Sichuan travel articles covering itineraries, seasons, planning, culture, history and local food.">
+  <meta property="og:url" content="https://sichuanjourney.com/travel-articles/">
+  <meta property="og:image" content="https://sichuanjourney.com/images/og-default.jpg">
+
+  <!-- 全站公共 CSS -->
+  <link rel="stylesheet" href="/style.css">
+
+  <style>
+    /* 页面专属样式 */
+    .hero { min-height: 510px; display: flex; align-items: center; position: relative; background: linear-gradient(90deg, rgba(23,33,43,.85), rgba(23,33,43,.5)), url("/images/hero.jpg") center/cover; }
+    .hero-inner { position: relative; padding: 75px 0; max-width: 720px; }
+    .hero h1 { font-size: clamp(42px,5.4vw,64px); line-height: 1.18; margin: 0 0 20px; color: #fff; }
+    .hero p { font-size: 17px; color: rgba(255,255,255,.9); max-width: 620px; margin: 0 0 28px; }
+    .hero .eyebrow { color: #f0b8b2; }
+    .btn-alt { background: transparent; border: 1px solid rgba(255,255,255,.6); color: #fff; margin-left: 10px; }
+    .btn-alt:hover { background: #fff; color: var(--dark); }
+
+    .crumb { padding: 18px 0 0; color: var(--muted); font-size: 13px; }
+    .intro { text-align: center; max-width: 790px; padding: 65px 0 30px; margin: 0 auto; }
+    .intro h2 { font-size: clamp(30px,3.5vw,42px); line-height: 1.2; margin: 10px 0 15px; }
+    .intro p { color: var(--muted); font-size: 16px; margin: 0 auto; max-width: 740px; line-height: 1.7; }
+
+    .categories { padding: 28px 0 76px; }
+    .catgrid { display: grid; grid-template-columns: repeat(5,1fr); gap: 16px; margin-top: 32px; }
+    .category { display: block; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; transition: .25s; background: #fff; text-decoration: none; color: inherit; }
+    .category:hover { transform: translateY(-4px); box-shadow: var(--shadow); border-color: var(--brand); }
+    .catimg { height: 140px; background: #e8ece7; }
+    .catimg img { width: 100%; height: 100%; object-fit: cover; }
+    .catcopy { padding: 17px; }
+    .category h3 { font-size: 18px; margin: 0 0 8px; }
+    .category p { font-size: 13px; color: var(--muted); line-height: 1.6; margin: 0 0 13px; min-height: 58px; }
+    .link { font-size: 13px; font-weight: 700; color: var(--brand); }
+    .link:after { content: " →"; }
+
+    .featured { background: var(--cream); padding: 74px 0 80px; border-top: 1px solid var(--line); }
+    .sectionhead { display: flex; justify-content: space-between; align-items: end; gap: 25px; margin-bottom: 28px; }
+    .sectionhead p { color: var(--muted); font-size: 15px; margin: 0; max-width: 620px; }
+    .sectionhead h2 { font-size: clamp(27px,3vw,37px); margin: 10px 0 15px; }
+
+    .grid3 { display: grid; grid-template-columns: repeat(3,1fr); gap: 22px; }
+    
+    /* 文章卡片样式 */
+    .article { display: flex; flex-direction: column; background: #fff; border-radius: 12px; overflow: hidden; transition: .25s; border: 1px solid var(--line); text-decoration: none; color: inherit; }
+    .article:hover { transform: translateY(-4px); box-shadow: var(--shadow); border-color: var(--brand); }
+    .artimg { height: 215px; position: relative; background: #e6eae5; }
+    .artimg img { width: 100%; height: 100%; object-fit: cover; }
+    .tag { position: absolute; top: 14px; left: 14px; background: rgba(255,255,255,.9); color: var(--brand); font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: .7px; padding: 6px 10px; border-radius: 4px; }
+    .artcopy { padding: 21px; flex: 1; display: flex; flex-direction: column; }
+    .meta { font-size: 11px; text-transform: uppercase; letter-spacing: 1px; color: var(--brand); font-weight: 800; margin: 0 0 10px; }
+    .article h3 { font-size: 21px; line-height: 1.3; margin: 0 0 10px; color: var(--ink); }
+    .article p { font-size: 14px; color: var(--muted); margin: 0 0 15px; flex: 1; line-height: 1.6; }
+    .soon { font-size: 12px; color: #8b928d; font-style: italic; }
+    .articles-empty { grid-column: 1 / -1; color: var(--muted); font-size: 15px; padding: 25px 0; margin: 0; }
+
+    .browse { padding: 75px 0; }
+    .panel { background: var(--dark); color: #fff; border-radius: 15px; padding: 40px 46px; display: grid; grid-template-columns: 1.2fr .8fr; gap: 35px; align-items: center; }
+    .panel h2 { font-size: 34px; margin: 10px 0 13px; color: #fff; }
+    .panel p { font-size: 15px; color: rgba(255,255,255,.8); margin: 0; }
+    .quicklinks { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 20px; }
+    .quicklinks a { font-size: 14px; padding: 9px 0; border-bottom: 1px solid rgba(255,255,255,.2); display: flex; justify-content: space-between; color: #fff; }
+    .quicklinks a:hover { color: var(--brand-soft); }
+    .quicklinks a:after { content: "↗"; color: #f0b8b2; }
+
+    @media(max-width:1000px){ .catgrid { grid-template-columns: repeat(3,1fr); } .grid3 { grid-template-columns: repeat(2,1fr); } }
+    @media(max-width:720px){ .catgrid { grid-template-columns: repeat(2,1fr); gap: 12px; } .catimg { height: 125px; } .category h3 { font-size: 16px; } .category p { min-height: 75px; } .sectionhead { display: block; } .grid3 { grid-template-columns: 1fr; } .panel { grid-template-columns: 1fr; padding: 30px; } .quicklinks { grid-template-columns: 1fr; } }
+    @media(max-width:390px){ .catgrid { grid-template-columns: 1fr; } .catimg { height: 155px; } .category p { min-height: 0; } }
+  </style>
+</head>
+
+<body>
+<script src="/nav.js"></script>
+
+<main>
+  <section class="hero">
+    <div class="container hero-inner">
+      <p class="eyebrow">Ideas, insights & practical advice</p>
+      <h1>Discover More of Sichuan</h1>
+      <p>Find inspiration for your next journey with practical travel articles on Sichuan’s landscapes, seasons, culture, food and unforgettable routes.</p>
+      <div style="display:flex; gap:10px; flex-wrap:wrap;">
+        <a class="btn btn-primary" href="#explore-categories">Explore Article Topics</a>
+        <a class="btn btn-alt" href="#latest-guides">Browse Travel Guides</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="container crumb">
+    <a href="/index.html">Home</a> / Travel Articles
+  </div>
+
+  <section class="container intro">
+    <p class="eyebrow">The Sichuan Journey Journal</p>
+    <h2>Travel Inspiration for Every Step of Your Trip</h2>
+    <p>Planning a first visit, choosing the right season or looking for a deeper understanding of local life? Browse our articles for useful ideas, destination context and practical details to help you plan a more rewarding Sichuan trip.</p>
+  </section>
+
+  <section class="container categories" id="explore-categories">
+    <div style="text-align:center;">
+      <p class="eyebrow">Explore by topic</p>
+      <h2>What Would You Like to Discover?</h2>
+      <p style="color:var(--muted); font-size:16px; max-width:600px; margin:0 auto;">Start with the travel topic that matters most to you, then explore guides selected to make planning easier.</p>
+    </div>
+    <div class="catgrid">
+      <a class="category" href="/travel-articles/itineraries/index.html">
+        <div class="catimg"><img src="/images/sichuan-road.jpg" alt="Mountain road itinerary"></div>
+        <div class="catcopy"><h3>Itineraries</h3><p>Explore route ideas, multi-day plans and practical ways to connect Sichuan’s main destinations.</p><span class="link">Explore itineraries</span></div>
+      </a>
+      <a class="category" href="/travel-articles/seasonal-travel/index.html">
+        <div class="catimg"><img src="/images/jiuzhaigou.jpg" alt="Autumn colors"></div>
+        <div class="catcopy"><h3>Seasonal Travel</h3><p>Compare seasons, weather patterns, autumn colors and the best time to visit different regions.</p><span class="link">Explore seasonal guides</span></div>
+      </a>
+      <a class="category" href="/travel-articles/travel-planning/index.html">
+        <div class="catimg"><img src="/images/hero-chengdu.jpg" alt="Travel planning"></div>
+        <div class="catcopy"><h3>Travel Planning</h3><p>Get practical advice on budgets, tickets, transport, packing and preparing for your trip.</p><span class="link">Explore planning tips</span></div>
+      </a>
+      <a class="category" href="/travel-articles/culture-history/index.html">
+        <div class="catimg"><img src="/images/sanxingdui.jpg" alt="Culture and history"></div>
+        <div class="catcopy"><h3>Culture & History</h3><p>Discover ancient Shu civilization, heritage sites, religious traditions and local customs.</p><span class="link">Explore culture & history</span></div>
+      </a>
+      <a class="category" href="/travel-articles/food-culture/index.html">
+        <div class="catimg"><img src="/images/food-table.jpg" alt="Local food"></div>
+        <div class="catcopy"><h3>Food & Local Life</h3><p>Explore Sichuan cuisine, Chengdu teahouses, traditional snacks and everyday local life.</p><span class="link">Explore food & local life</span></div>
+      </a>
+    </div>
+  </section>
+
+  <section class="featured" id="latest-guides">
+    <div class="container">
+      <div class="sectionhead">
+        <div>
+          <p class="eyebrow">The complete Sichuan travel library</p>
+          <h2>All Sichuan Travel Articles</h2>
+          <p>Explore all our published Sichuan travel guides, covering itineraries, seasonal travel, trip planning, culture, history and local food.</p>
+        </div>
+        <a class="link" href="#explore-categories" style="white-space:nowrap;">Browse by topic</a>
+      </div>
+
+      <!-- 自动化插槽 -->
+      <div class="article-directory-controls"><label class="directory-field directory-search"><span>Search articles</span><input id="article-search" type="search" placeholder="Search by title or keyword" autocomplete="off"></label><label class="directory-field"><span>Category</span><select id="article-category-filter"><option value="all">All categories</option><option value="itineraries">Itineraries</option><option value="seasonal-travel">Seasonal Travel</option><option value="travel-planning">Travel Planning</option><option value="culture-history">Culture &amp; History</option><option value="food-culture">Food &amp; Local Life</option></select></label><label class="directory-field"><span>Sort by</span><select id="article-sort"><option value="newest">Latest first</option><option value="oldest">Oldest first</option></select></label></div><p class="article-results-count" id="article-results-count" aria-live="polite"></p>
+<div class="grid3" id="all-articles-container">
+<a class="article" href="/travel-articles/seasonal-travel/sichuan-in-december-winter-scenery-snow-travel-planning/" data-category="seasonal-travel" data-date="2026-12-12" aria-label="Read Sichuan in December: Winter Scenery, Snow and Travel Planning"><div class="artcopy"><p class="meta">Seasonal Travel · December 12, 2026</p><h3>Sichuan in December: Winter Scenery, Snow and Travel Planning</h3><p>Plan a December trip to Sichuan with realistic weather expectations, winter scenery, snow destinations, regional route ideas, packing advice and current access checks.</p><span class="read-more">Read Article →</span></div></a>
+<a class="article" href="/travel-articles/travel-planning/a-practical-sichuan-itinerary-for-travelers-with-limited-vacation-time/" data-category="travel-planning" data-date="2026-12-11" aria-label="Read A Practical Sichuan Itinerary for Travelers with Limited Vacation Time"><div class="artcopy"><p class="meta">Travel Planning · December 11, 2026</p><h3>A Practical Sichuan Itinerary for Travelers with Limited Vacation Time</h3><p>Short on vacation days? Build a realistic Sichuan itinerary for 3, 5, 7 or 10 days, with route choices, travel-time trade-offs and destination advice.</p><span class="read-more">Read Article →</span></div></a>
+<a class="article" href="/travel-articles/travel-planning/how-much-does-a-trip-to-sichuan-cost/" data-category="travel-planning" data-date="2026-12-10" aria-label="Read How Much Does a Trip to Sichuan Cost for International Travelers?"><div class="artcopy"><p class="meta">Travel Planning · December 10, 2026</p><h3>How Much Does a Trip to Sichuan Cost for International Travelers?</h3><p>Compare realistic Sichuan travel budget ranges, major expenses, destination costs and the travel styles best suited to Chengdu, Leshan, Mount Emei, Jiuzhaigou and Western Sichuan.</p><span class="read-more">Read Article →</span></div></a>
+<a class="article" href="/travel-articles/travel-planning/is-sichuan-suitable-for-first-time-visitors-to-china/" data-category="travel-planning" data-date="2026-12-07" aria-label="Read Is Sichuan Suitable for First-Time Visitors to China?"><div class="artcopy"><p class="meta">Travel Planning · December 7, 2026</p><h3>Is Sichuan Suitable for First-Time Visitors to China?</h3><p>Find out whether Sichuan is a good first destination in China, with practical advice on Chengdu, language, payments, internet access, transport, food and regional travel.</p><span class="read-more">Read Article →</span></div></a>
+<a class="article" href="/travel-articles/travel-planning/what-to-know-before-traveling-to-sichuan/" data-category="travel-planning" data-date="2026-12-04" aria-label="Read What Should You Know Before Traveling to Sichuan, China?"><div class="artcopy"><p class="meta">Travel Planning · December 4, 2026</p><h3>What Should You Know Before Traveling to Sichuan, China?</h3><p>Planning a trip to Sichuan, China? Prepare for entry rules, mobile payments, internet access, transport, weather, altitude, bookings and regional travel.</p><span class="read-more">Read Article →</span></div></a>
+<a class="article" href="/travel-articles/food-culture/difference-between-sichuan-cuisine-and-chongqing-cuisine/" data-category="food-culture" data-date="2026-12-03" aria-label="Read What Is the Difference Between Sichuan Cuisine and Chongqing Cuisine?"><div class="artcopy"><p class="meta">Food &amp; Local Life · December 3, 2026</p><h3>What Is the Difference Between Sichuan Cuisine and Chongqing Cuisine?</h3><p>Compare Sichuan and Chongqing cuisine beyond the stereotype: shared roots, flavour profiles, hotpot, noodles, signature dishes and what travellers should order.</p><span class="read-more">Read Article →</span></div></a>
+<a class="article" href="/travel-articles/food-culture/how-did-sichuan-become-one-of-chinas-most-famous-food-regions/" data-category="food-culture" data-date="2026-12-02" aria-label="Read How Did Sichuan Become One of China&#39;s Most Famous Food Regions?"><div class="artcopy"><p class="meta">Food &amp; Local Life · December 2, 2026</p><h3>How Did Sichuan Become One of China&#39;s Most Famous Food Regions?</h3><p>Explore how the Chengdu Plain, migration, chilli peppers, Sichuan pepper, fermented seasonings and cooking traditions shaped Sichuan&#39;s famous regional cuisine.</p><span class="read-more">Read Article →</span></div></a>
+<a class="article" href="/travel-articles/culture-history/why-are-sanxingdui-bronze-masks-so-unusual/" data-category="culture-history" data-date="2026-12-01" aria-label="Read Why Are Sanxingdui Bronze Masks So Unusual?"><div class="artcopy"><p class="meta">Culture &amp; History · December 1, 2026</p><h3>Why Are Sanxingdui Bronze Masks So Unusual?</h3><p>Discover why Sanxingdui bronze masks have protruding eyes, oversized ears and monumental forms, and what their design reveals about ancient Shu ritual culture and bronze craftsmanship.</p><span class="read-more">Read Article →</span></div></a>
+<a class="article" href="/travel-articles/culture-history/why-sichuan-is-called-land-of-abundance/" data-category="culture-history" data-date="2026-11-30" aria-label="Read Why Has Sichuan Been Called the Land of Abundance?"><div class="artcopy"><p class="meta">Culture &amp; History · November 30, 2026</p><h3>Why Has Sichuan Been Called the Land of Abundance?</h3><p>Discover why Sichuan is known as the Land of Abundance, from the fertile Chengdu Plain and Dujiangyan irrigation system to its rivers, climate and history.</p><span class="read-more">Read Article →</span></div></a>
+<a class="article" href="/travel-articles/seasonal-travel/sichuan-travel-by-season/" data-category="seasonal-travel" data-date="2026-11-29" aria-label="Read Sichuan Travel by Season: How to Choose the Right Time for Your Trip"><div class="artcopy"><p class="meta">Seasonal Travel · November 29, 2026</p><h3>Sichuan Travel by Season: How to Choose the Right Time for Your Trip</h3><p>Compare Sichuan in spring, summer, autumn and winter. Learn how weather, altitude, scenery, crowds and transport affect the best time for your trip.</p><span class="read-more">Read Article →</span></div></a>
+<a class="article" href="/travel-articles/itineraries/choose-first-sichuan-travel-route/" data-category="itineraries" data-date="2026-11-28" aria-label="Read How to Choose the Right Travel Route for Your First Sichuan Holiday"><div class="artcopy"><p class="meta">Itineraries · November 28, 2026</p><h3>How to Choose the Right Travel Route for Your First Sichuan Holiday</h3><p>Choose a realistic first Sichuan route by trip length, region, interests and transport, with sample itineraries from four to fourteen days.</p><span class="read-more">Read Article →</span></div></a>
+<a class="article" href="/travel-articles/seasonal-travel/sichuan-winter-snow-scenery/" data-category="seasonal-travel" data-date="2026-11-26" aria-label="Read Sichuan in Winter: Where to See Snow and Enjoy Winter Scenery"><div class="artcopy"><p class="meta">Seasonal Travel · November 26, 2026</p><h3>Sichuan in Winter: Where to See Snow and Enjoy Winter Scenery</h3><p>Discover where to see snow in Sichuan in winter, from Xiling Snow Mountain and Mount Emei to Jiuzhaigou, Bipenggou and Western Sichuan.</p><span class="read-more">Read Article →</span></div></a>
+<a class="article" href="/travel-articles/itineraries/6-days-in-sichuan-itinerary/" data-category="itineraries" data-date="2026-11-25" aria-label="Read 6 Days in Sichuan: How to Combine Cities, Mountains and Heritage Sites"><div class="artcopy"><p class="meta">Itineraries · November 25, 2026</p><h3>6 Days in Sichuan: How to Combine Cities, Mountains and Heritage Sites</h3><p>Plan a balanced six-day Sichuan trip connecting Chengdu, Sanxingdui, Dujiangyan, Mount Qingcheng, Leshan and Mount Emei.</p><span class="read-more">Read Article →</span></div></a>
+<a class="article" href="/travel-articles/food-culture/what-makes-sichuan-cuisine-different/" data-category="food-culture" data-date="2026-11-24" aria-label="Read What Makes Sichuan Cuisine Different From Other Chinese Food?"><div class="artcopy"><p class="meta">Food &amp; Local Life · November 24, 2026</p><h3>What Makes Sichuan Cuisine Different From Other Chinese Food?</h3><p>Discover what makes Sichuan cuisine different from other Chinese food, including mala flavors, fermented seasonings, cooking techniques and regional specialties.</p><span class="read-more">Read Article →</span></div></a>
+<a class="article" href="/travel-articles/food-culture/why-is-sichuan-food-so-spicy/" data-category="food-culture" data-date="2026-11-23" aria-label="Read Why Is Sichuan Food So Spicy? Understanding Its Unique Flavours"><div class="artcopy"><p class="meta">Food &amp; Local Life · November 23, 2026</p><h3>Why Is Sichuan Food So Spicy? Understanding Its Unique Flavours</h3><p>Discover why Sichuan food is famous for its spicy, numbing mala flavour, how chillies and Sichuan pepper work together, and what to order if you prefer milder food.</p><span class="read-more">Read Article →</span></div></a>
+<a class="article" href="/travel-articles/culture-history/qin-conquest-sichuan-history/" data-category="culture-history" data-date="2026-11-17" aria-label="Read Qin Conquest of Sichuan: How It Changed the Region"><div class="artcopy"><p class="meta">Culture &amp; History · November 17, 2026</p><h3>Qin Conquest of Sichuan: How It Changed the Region</h3><p>Discover how the Qin conquest of Shu and Ba reshaped Sichuan through new administration, migration, roads, irrigation and lasting cultural change.</p><span class="read-more">Read Article →</span></div></a>
+<a class="article" href="/travel-articles/culture-history/three-kingdoms-sichuan-history-sites/" data-category="culture-history" data-date="2026-11-16" aria-label="Read Three Kingdoms History in Sichuan: 4 Historic Sites to Visit"><div class="artcopy"><p class="meta">Culture &amp; History · November 16, 2026</p><h3>Three Kingdoms History in Sichuan: 4 Historic Sites to Visit</h3><p>Explore Sichuan&#39;s Three Kingdoms history through Wuhou Shrine, Zhaohua Ancient City, Jianmen Pass and Baima Pass, with practical tips for visiting.</p><span class="read-more">Read Article →</span></div></a>
+<a class="article" href="/travel-articles/seasonal-travel/best-season-to-visit-sichuan-first-time-travelers/" data-category="seasonal-travel" data-date="2026-11-14" aria-label="Read Best Season to Visit Sichuan for First-Time Travelers"><div class="artcopy"><p class="meta">Seasonal Travel · November 14, 2026</p><h3>Best Season to Visit Sichuan for First-Time Travelers</h3><p>Planning your first trip to Sichuan? Compare spring, summer, autumn and winter by region, weather, crowds and travel style to choose the right season.</p><span class="read-more">Read Article →</span></div></a>
+<a class="article" href="/travel-articles/seasonal-travel/sichuan-autumn-best-destinations/" data-category="seasonal-travel" data-date="2026-11-13" aria-label="Read Sichuan in Autumn: 7 Best Places for Fall Colors"><div class="artcopy"><p class="meta">Seasonal Travel · November 13, 2026</p><h3>Sichuan in Autumn: 7 Best Places for Fall Colors</h3><p>Discover the best places to see autumn colors in Sichuan, from Jiuzhaigou&#39;s golden forests to Daocheng Yading&#39;s mountain scenery.</p><span class="read-more">Read Article →</span></div></a>
+<a class="article" href="/travel-articles/itineraries/4-days-in-sichuan/" data-category="itineraries" data-date="2026-11-12" aria-label="Read 4 Days in Sichuan: A Balanced Itinerary for Culture, Nature and Food"><div class="artcopy"><p class="meta">Itineraries · November 12, 2026</p><h3>4 Days in Sichuan: A Balanced Itinerary for Culture, Nature and Food</h3><p>Plan 4 days in Sichuan with a balanced Chengdu itinerary, giant pandas, historic sites, local food and day trips to Leshan and Dujiangyan.</p><span class="read-more">Read Article →</span></div></a>
+<a class="article" href="/travel-articles/itineraries/how-to-spend-3-days-in-sichuan/" data-category="itineraries" data-date="2026-11-11" aria-label="Read How to Spend 3 Days in Sichuan: Best Destinations and Daily Routes"><div class="artcopy"><p class="meta">Itineraries · November 11, 2026</p><h3>How to Spend 3 Days in Sichuan: Best Destinations and Daily Routes</h3><p>Plan 3 days in Sichuan with a practical Chengdu-based itinerary, daily routes, panda visits and day-trip options to Leshan, Dujiangyan and Mount Qingcheng.</p><span class="read-more">Read Article →</span></div></a>
+<a class="article" href="/travel-articles/itineraries/10-days-in-sichuan-independent-travel-itinerary/" data-category="itineraries" data-date="" aria-label="Read 10 Days in Sichuan: A Complete Route for Independent Travelers"><div class="artcopy"><p class="meta">Itineraries</p><h3>10 Days in Sichuan: A Complete Route for Independent Travelers</h3><p>Plan 10 days in Sichuan independently with a practical Chengdu, Sanxingdui, Dujiangyan, Jiuzhaigou and Huanglong itinerary, transport advice and booking tips.</p><span class="read-more">Read Article →</span></div></a>
+<a class="article" href="/travel-articles/travel-planning/how-to-plan-a-sichuan-trip/" data-category="travel-planning" data-date="" aria-label="Read How to Plan a Sichuan Trip"><div class="artcopy"><p class="meta">Travel Planning</p><h3>How to Plan a Sichuan Trip</h3><p>Plan your first Sichuan trip with realistic route ideas, trip-length advice, transport tips and guidance for Chengdu, Jiuzhaigou, Huanglong and Western Sichuan.</p><span class="read-more">Read Article →</span></div></a>
+<a class="article" href="/travel-articles/travel-planning/what-to-pack-for-a-sichuan-trip/" data-category="travel-planning" data-date="" aria-label="Read What to Pack for a Sichuan Trip"><div class="artcopy"><p class="meta">Travel Planning</p><h3>What to Pack for a Sichuan Trip</h3><p>Prepare for changing weather, city sightseeing and mountain destinations with a practical packing approach.</p><span class="read-more">Read Article →</span></div></a>
+</div>
+<nav class="article-pagination" id="article-pagination" aria-label="Article pages"></nav>
+
+    </div>
+  </section>
+
+  <section class="container browse">
+    <div class="panel">
+      <div>
+        <p class="eyebrow" style="color:#f0b8b2;">Plan beyond the inspiration</p>
+        <h2>Ready to Turn Ideas into a Sichuan Trip?</h2>
+        <p>Once you have found the places and experiences that interest you, use our destination guides, tour ideas and practical travel resources to shape a realistic itinerary.</p>
+      </div>
+      <div class="quicklinks">
+        <a href="/attractions/index.html">Explore Attractions</a>
+        <a href="/tours/index.html">Browse Sichuan Tours</a>
+        <a href="/travel-tips/index.html">Read Travel Tips</a>
+        <a href="/transportation/index.html">Plan Transportation</a>
+        <a href="/best-time-to-visit-sichuan/index.html">Choose the Best Season</a>
+        <a href="/contact/index.html">Contact Sichuan Journey</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- 全站统一页脚 (防样式污染版) -->
+<footer class="site-footer"><div class="container"><div class="footer-grid">
+    <div><a class="footer-brand" href="/index.html">Sichuan<span>Journey</span></a><p>An independent travel guide to Sichuan, helping international visitors compare attractions, routes, food and practical travel information.</p></div>
+    <div><h2>Explore</h2><ul><li><a href="/attractions/index.html">All Attractions</a></li><li><a href="/tours/index.html">Sichuan Tours</a></li><li><a href="/destinations/chengdu/index.html">Chengdu Guide</a></li><li><a href="/attractions/western-sichuan/index.html">Western Sichuan</a></li></ul></div>
+    <div><h2>Plan</h2><ul><li><a href="/sichuan-facts/index.html">Travel Facts</a></li><li><a href="/transportation/index.html">Transportation</a></li><li><a href="/best-time-to-visit-sichuan/index.html">Best Time to Visit</a></li><li><a href="/travel-tips/sichuan-altitude-guide/index.html">Altitude Guide</a></li></ul></div>
+    <div><h2>More</h2><ul><li><a href="/dining/index.html">Food Guide</a></li><li><a href="/travel-tips/index.html">Travel Tips</a></li><li><a href="/tours/index.html">Request a Quote</a></li><li><a href="/contact/index.html">Contact Us</a></li></ul></div>
+    <div><h2>Article Topics</h2><ul><li><a href="/travel-articles/index.html">All Travel Articles</a></li><li><a href="/travel-articles/itineraries/index.html">Itineraries</a></li><li><a href="/travel-articles/seasonal-travel/index.html">Seasonal Travel</a></li><li><a href="/travel-articles/travel-planning/index.html">Travel Planning</a></li><li><a href="/travel-articles/culture-history/index.html">Culture & History</a></li><li><a href="/travel-articles/food-culture/index.html">Food & Local Life</a></li></ul></div>
+  </div><div class="footer-bottom"><span>© 2026 Sichuan Journey. All rights reserved.</span><span>Travel conditions, ticket rules and opening hours can change. Check official sources before departure.</span><span><a href="/editorial-policy/index.html">Editorial Policy</a><a href="/privacy-policy/index.html">Privacy Policy</a><a href="/terms/index.html">Terms of Service</a></span></div></div></footer>
+<script src="/app.js"></script>
+<script src="/scripts/article-directory.js" defer></script>
+</body>
+</html>

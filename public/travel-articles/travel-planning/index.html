@@ -1,0 +1,735 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Sichuan Travel Planning: Budget, Transport & Practical Tips | Sichuan Journey</title>
+  <meta name="description" content="Practical guides for planning your Sichuan trip, covering ticket booking, travel budgets, transport choices, and packing preparation.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://sichuanjourney.com/travel-articles/travel-planning/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sichuan Travel Planning: Budget, Transport & Practical Tips">
+  <meta property="og:description" content="Practical advice to help you prepare for a Sichuan trip, from budgets and transport to tickets and packing.">
+  <meta property="og:url" content="https://sichuanjourney.com/travel-articles/travel-planning/">
+  <meta property="og:image" content="https://sichuanjourney.com/images/og-default.jpg">
+
+  <link rel="stylesheet" href="/style.css">
+
+  <style>
+    /* =========================================
+       HERO
+    ========================================= */
+
+    .hero {
+      min-height: 490px;
+      display: flex;
+      align-items: center;
+      background: linear-gradient(90deg, rgba(23,33,43,.85), rgba(23,33,43,.5)), url("/images/hero-chengdu.jpg") center 48%/cover;
+    }
+
+    .hero-content {
+      max-width: 760px;
+      padding: 82px 0 88px;
+    }
+
+    .hero h1 {
+      font-size: clamp(38px,5.4vw,64px);
+      line-height: 1.08;
+      margin: 0 0 22px;
+      color: #fff;
+      letter-spacing: -1.8px;
+    }
+
+    .hero p {
+      font-size: 17px;
+      line-height: 1.8;
+      color: rgba(255,255,255,.9);
+      max-width: 650px;
+      margin: 0 0 30px;
+    }
+
+    .hero .eyebrow {
+      color: #f0b8b2;
+    }
+
+    .btn-alt {
+      background: transparent;
+      border: 1px solid rgba(255,255,255,.6);
+      color: #fff;
+      margin-left: 10px;
+    }
+
+    .btn-alt:hover {
+      background: #fff;
+      color: var(--dark);
+    }
+
+    /* =========================================
+       INTRODUCTION
+    ========================================= */
+
+    .intro {
+      padding: 68px 0 58px;
+    }
+
+    .intro h2 {
+      font-size: clamp(27px,3vw,37px);
+      line-height: 1.2;
+      margin: 10px 0 15px;
+    }
+
+    .intro-copy {
+      max-width: 850px;
+      color: var(--muted);
+      font-size: 16px;
+      margin-bottom: 30px;
+      line-height: 1.7;
+    }
+
+    .quick-grid {
+      display: grid;
+      grid-template-columns: repeat(4,1fr);
+      gap: 15px;
+      margin-top: 34px;
+    }
+
+    .quick-card {
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 22px;
+      background: #fff;
+      transition: .2s;
+      display: block;
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .quick-card:hover {
+      box-shadow: var(--shadow);
+      transform: translateY(-3px);
+      border-color: var(--brand);
+    }
+
+    .quick-card .num {
+      font-size: 11px;
+      letter-spacing: 1px;
+      font-weight: 850;
+      color: var(--brand);
+    }
+
+    .quick-card h3 {
+      font-size: 18px;
+      line-height: 1.3;
+      margin: 8px 0;
+      color: var(--ink);
+    }
+
+    .quick-card p {
+      font-size: 13px;
+      color: var(--muted);
+      margin: 0;
+    }
+
+    /* =========================================
+       AUTOMATIC ARTICLE SECTION
+    ========================================= */
+
+    .guide-section {
+      padding: 65px 0 74px;
+      background: var(--cream);
+      border-top: 1px solid var(--line);
+    }
+
+    .section-head {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 25px;
+      margin-bottom: 32px;
+    }
+
+    .section-head p {
+      max-width: 560px;
+      color: var(--muted);
+      font-size: 15px;
+      margin: 0;
+      line-height: 1.7;
+    }
+
+    .section-head h2 {
+      font-size: clamp(27px,3vw,37px);
+      margin: 10px 0 0;
+      line-height: 1.2;
+    }
+
+    .articles-empty {
+      grid-column: 1 / -1;
+      color: var(--muted);
+      font-size: 15px;
+      padding: 25px 0;
+      margin: 0;
+    }
+
+    /* Article grid: two columns on desktop */
+
+    #category-articles-container.grid3 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+      align-items: stretch;
+      margin-top: 0;
+    }
+
+    /* Individual article card */
+
+    #category-articles-container > .article {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+      min-height: 255px;
+      height: 100%;
+      padding: 27px 24px 25px;
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      color: inherit;
+      text-decoration: none;
+      box-shadow: 0 2px 8px rgba(23,33,43,.025);
+      transition: border-color .2s ease, box-shadow .2s ease, transform .2s ease;
+    }
+
+    #category-articles-container > .article:hover {
+      border-color: rgba(151,43,38,.35);
+      box-shadow: 0 10px 28px rgba(23,33,43,.07);
+      transform: translateY(-3px);
+    }
+
+    /* Article card content */
+
+    #category-articles-container .artcopy {
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      width: 100%;
+      min-width: 0;
+    }
+
+    /* Category label */
+
+    #category-articles-container .artcopy .meta {
+      margin: 0 0 20px;
+      color: #687582;
+      font-size: 12px;
+      line-height: 1.4;
+      font-weight: 850;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+    }
+
+    /* Article title */
+
+    #category-articles-container .artcopy h3 {
+      margin: 0 0 13px;
+      color: var(--ink);
+      font-size: 23px;
+      line-height: 1.35;
+      font-weight: 800;
+      letter-spacing: -.35px;
+    }
+
+    /* Article description */
+
+    #category-articles-container .artcopy > p:not(.meta) {
+      margin: 0 0 22px;
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.7;
+    }
+
+    /* Read Article link */
+
+    #category-articles-container .artcopy .read-more {
+      display: inline-block;
+      margin-top: auto;
+      padding-top: 4px;
+      color: var(--brand);
+      font-size: 15px;
+      font-weight: 750;
+      line-height: 1.5;
+      transition: color .2s ease;
+    }
+
+    #category-articles-container > .article:hover .read-more {
+      color: var(--dark);
+    }
+
+    /* =========================================
+       FIVE-STEP PLANNING SECTION
+    ========================================= */
+
+    .steps {
+      padding: 74px 0;
+    }
+
+    .steps-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .steps-photo {
+      height: 410px;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+
+    .steps-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .steps-copy p {
+      font-size: 16px;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+
+    .step-list {
+      list-style: none;
+      padding: 0;
+      margin: 24px 0;
+    }
+
+    .step-list li {
+      position: relative;
+      padding: 0 0 17px 42px;
+    }
+
+    .step-list li:before {
+      content: attr(data-step);
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--brand-soft);
+      color: var(--brand);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      font-weight: 850;
+    }
+
+    .step-list strong {
+      display: block;
+      font-size: 16px;
+      margin-bottom: 3px;
+      color: var(--ink);
+    }
+
+    .step-list span {
+      font-size: 14px;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+
+    /* =========================================
+       RESOURCE SECTION
+    ========================================= */
+
+    .resource-band {
+      padding: 58px 0;
+      background: var(--cream);
+      border-top: 1px solid var(--line);
+    }
+
+    .resource-inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 36px;
+      align-items: center;
+    }
+
+    .resource-copy p {
+      font-size: 16px;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+
+    .resource-links {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    .resource-link {
+      padding: 18px;
+      border: 1px solid var(--line);
+      background: #fff;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 750;
+      color: var(--brand);
+      transition: .2s;
+      text-decoration: none;
+    }
+
+    .resource-link:hover {
+      border-color: var(--brand);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow);
+    }
+
+    .resource-link small {
+      display: block;
+      font-size: 12px;
+      color: var(--muted);
+      font-weight: 500;
+      margin-top: 5px;
+    }
+
+    /* =========================================
+       CALL TO ACTION
+    ========================================= */
+
+    .banner {
+      background: var(--dark);
+      color: #fff;
+      border-radius: 14px;
+      padding: 45px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 30px;
+      margin-bottom: 60px;
+    }
+
+    .banner h2 {
+      color: #fff;
+      margin: 0 0 10px;
+      font-size: 30px;
+    }
+
+    .banner p {
+      color: rgba(255,255,255,.85);
+      margin: 0;
+      max-width: 650px;
+    }
+
+    .banner .btn {
+      white-space: nowrap;
+    }
+
+    /* =========================================
+       RESPONSIVE DESIGN
+    ========================================= */
+
+    @media(max-width:900px) {
+      .quick-grid {
+        grid-template-columns: repeat(2,1fr);
+      }
+
+      .steps-grid {
+        gap: 30px;
+      }
+
+      #category-articles-container.grid3 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+      }
+
+      #category-articles-container > .article {
+        padding: 24px 21px;
+      }
+    }
+
+    @media(max-width:680px) {
+      .quick-grid {
+        gap: 10px;
+      }
+
+      .quick-card {
+        padding: 16px;
+      }
+
+      .section-head {
+        display: block;
+      }
+
+      .section-head > p {
+        margin-top: 15px;
+      }
+
+      #category-articles-container.grid3 {
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+
+      #category-articles-container > .article {
+        min-height: 0;
+        padding: 24px 21px;
+      }
+
+      #category-articles-container .artcopy .meta {
+        margin-bottom: 15px;
+      }
+
+      #category-articles-container .artcopy h3 {
+        font-size: 21px;
+      }
+
+      .steps-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .steps-photo {
+        height: 250px;
+        order: 2;
+      }
+
+      .resource-inner {
+        grid-template-columns: 1fr;
+      }
+
+      .resource-links {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .banner {
+        display: block;
+        text-align: center;
+        padding: 30px;
+      }
+
+      .banner .btn {
+        margin-top: 20px;
+      }
+    }
+
+    @media(max-width:420px) {
+      .resource-links {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-content {
+        padding: 65px 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+<script src="/nav.js"></script>
+
+<main>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-content">
+      <p class="eyebrow">Prepare with confidence</p>
+      <h1>Sichuan Travel Planning Guides</h1>
+      <p>Make the practical decisions before you go. Explore useful advice on budgeting, transport, attraction tickets, packing and the details that can make a Sichuan trip smoother.</p>
+
+      <div style="display:flex; gap:10px; flex-wrap:wrap;">
+        <a class="btn btn-primary" href="#planning-guides">Browse Planning Guides</a>
+        <a class="btn btn-alt" href="/transportation/index.html">Explore Transportation</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Intro -->
+  <section class="container intro">
+    <p class="eyebrow">Start with the essentials</p>
+    <h2>Plan Your Sichuan Trip Step by Step</h2>
+
+    <p class="intro-copy">
+      A successful trip starts with more than choosing attractions. Think about your travel dates, budget, route, transport, ticket arrangements and what to pack. These planning topics help you make informed decisions before departure, especially when combining cities, remote scenic areas and high-altitude destinations.
+    </p>
+
+    <div class="quick-grid">
+
+      <a class="quick-card" href="/transportation/index.html">
+        <span class="num">01 / GETTING AROUND</span>
+        <h3>Transport & Routes</h3>
+        <p>Compare trains, flights, buses, private cars and regional transfers.</p>
+      </a>
+
+      <a class="quick-card" href="#planning-guides">
+        <span class="num">02 / COSTS</span>
+        <h3>Budget & Costs</h3>
+        <p>Think through accommodation, transport, meals, tickets and trip length.</p>
+      </a>
+
+      <a class="quick-card" href="#planning-guides">
+        <span class="num">03 / BOOKINGS</span>
+        <h3>Tickets & Reservations</h3>
+        <p>Prepare for attraction entry, transport bookings and busy travel periods.</p>
+      </a>
+
+      <a class="quick-card" href="#preparation">
+        <span class="num">04 / BEFORE DEPARTURE</span>
+        <h3>Packing & Preparation</h3>
+        <p>Plan clothing, essentials, connectivity and destination-specific needs.</p>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- Automatically Generated Article Section -->
+  <section class="guide-section" id="planning-guides">
+    <div class="container">
+
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Practical information</p>
+          <h2>Explore Sichuan Travel Planning Guides</h2>
+        </div>
+
+        <p>
+          Find practical articles covering trip preparation, travel budgets, attraction tickets, packing and other important decisions before your Sichuan journey.
+        </p>
+      </div>
+
+      <!--
+        IMPORTANT:
+        Do not remove or rename this container.
+        The build-articles.js script automatically inserts
+        published article cards into this element.
+      -->
+      <div class="grid3" id="category-articles-container">
+<a class="article" href="/travel-articles/travel-planning/a-practical-sichuan-itinerary-for-travelers-with-limited-vacation-time/" data-category="travel-planning" data-date="2026-12-11" aria-label="Read A Practical Sichuan Itinerary for Travelers with Limited Vacation Time"><div class="artcopy"><p class="meta">Travel Planning · December 11, 2026</p><h3>A Practical Sichuan Itinerary for Travelers with Limited Vacation Time</h3><p>Short on vacation days? Build a realistic Sichuan itinerary for 3, 5, 7 or 10 days, with route choices, travel-time trade-offs and destination advice.</p><span class="read-more">Read Article →</span></div></a>
+<a class="article" href="/travel-articles/travel-planning/how-much-does-a-trip-to-sichuan-cost/" data-category="travel-planning" data-date="2026-12-10" aria-label="Read How Much Does a Trip to Sichuan Cost for International Travelers?"><div class="artcopy"><p class="meta">Travel Planning · December 10, 2026</p><h3>How Much Does a Trip to Sichuan Cost for International Travelers?</h3><p>Compare realistic Sichuan travel budget ranges, major expenses, destination costs and the travel styles best suited to Chengdu, Leshan, Mount Emei, Jiuzhaigou and Western Sichuan.</p><span class="read-more">Read Article →</span></div></a>
+<a class="article" href="/travel-articles/travel-planning/is-sichuan-suitable-for-first-time-visitors-to-china/" data-category="travel-planning" data-date="2026-12-07" aria-label="Read Is Sichuan Suitable for First-Time Visitors to China?"><div class="artcopy"><p class="meta">Travel Planning · December 7, 2026</p><h3>Is Sichuan Suitable for First-Time Visitors to China?</h3><p>Find out whether Sichuan is a good first destination in China, with practical advice on Chengdu, language, payments, internet access, transport, food and regional travel.</p><span class="read-more">Read Article →</span></div></a>
+<a class="article" href="/travel-articles/travel-planning/what-to-know-before-traveling-to-sichuan/" data-category="travel-planning" data-date="2026-12-04" aria-label="Read What Should You Know Before Traveling to Sichuan, China?"><div class="artcopy"><p class="meta">Travel Planning · December 4, 2026</p><h3>What Should You Know Before Traveling to Sichuan, China?</h3><p>Planning a trip to Sichuan, China? Prepare for entry rules, mobile payments, internet access, transport, weather, altitude, bookings and regional travel.</p><span class="read-more">Read Article →</span></div></a>
+</div>
+<p class="category-view-all" data-generated-view-all><a class="btn btn-outline-dark" href="/travel-articles/travel-planning/all/">View all 6 Travel Planning articles →</a></p>
+
+
+    </div>
+  </section>
+
+  <!-- Steps -->
+  <section class="steps" id="preparation">
+    <div class="container steps-grid">
+
+      <div class="steps-copy">
+        <p class="eyebrow">A practical planning sequence</p>
+        <h2>Five Things to Sort Out Before You Go</h2>
+
+        <p>
+          Use this simple sequence to turn travel ideas into a workable plan. The details will vary depending on the season, destinations and whether you travel independently or with a tour.
+        </p>
+
+        <ol class="step-list">
+          <li data-step="1">
+            <strong>Choose your travel window</strong>
+            <span>Compare seasonal conditions, public holidays and the best time for your priority destinations.</span>
+          </li>
+
+          <li data-step="2">
+            <strong>Set a realistic route</strong>
+            <span>Group nearby destinations and leave enough time for long-distance transfers.</span>
+          </li>
+
+          <li data-step="3">
+            <strong>Estimate your budget</strong>
+            <span>Account for transport, accommodation, meals, attraction tickets and contingency costs.</span>
+          </li>
+
+          <li data-step="4">
+            <strong>Check booking requirements</strong>
+            <span>Review current official ticket, rail and scenic-area booking instructions before paying.</span>
+          </li>
+
+          <li data-step="5">
+            <strong>Prepare for local conditions</strong>
+            <span>Pack for the season and route, and check altitude, weather and road conditions where relevant.</span>
+          </li>
+        </ol>
+      </div>
+
+      <div class="steps-photo">
+        <img src="/images/hero-tips.jpg" alt="Travel planning map, notebook and camera" loading="lazy">
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Resources -->
+  <section class="resource-band">
+    <div class="container resource-inner">
+
+      <div class="resource-copy">
+        <p class="eyebrow">Useful destination resources</p>
+        <h2>Continue Planning with Our Practical Guides</h2>
+
+        <p>
+          Some planning questions need a dedicated destination or logistics guide. Use these resources to check route details, seasonal timing and preparation for higher elevations.
+        </p>
+      </div>
+
+      <div class="resource-links">
+
+        <a class="resource-link" href="/transportation/index.html">
+          Sichuan Transportation
+          <small>Trains, flights, buses and private cars</small>
+        </a>
+
+        <a class="resource-link" href="/best-time-to-visit-sichuan/index.html">
+          Best Time to Visit
+          <small>Weather and seasonal travel advice</small>
+        </a>
+
+        <a class="resource-link" href="/travel-tips/sichuan-altitude-guide/index.html">
+          Sichuan Altitude Guide
+          <small>Elevation and acclimatization basics</small>
+        </a>
+
+        <a class="resource-link" href="/travel-tips/index.html">
+          Travel Tips
+          <small>Practical advice for visitors</small>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="container" style="margin-top:60px;">
+    <div class="banner">
+
+      <div>
+        <h2>Want a Simpler Way to Plan Your Route?</h2>
+        <p>
+          Explore suggested Sichuan tours for a clearer starting point, then compare the itinerary, pace and destinations with your own travel plans.
+        </p>
+      </div>
+
+      <a class="btn btn-primary" href="/tours/index.html">Browse Sichuan Tours</a>
+
+    </div>
+  </section>
+
+</main>
+
+<!-- Unified Site Footer -->
+<footer class="site-footer"><div class="container"><div class="footer-grid">
+    <div><a class="footer-brand" href="/index.html">Sichuan<span>Journey</span></a><p>An independent travel guide to Sichuan, helping international visitors compare attractions, routes, food and practical travel information.</p></div>
+    <div><h2>Explore</h2><ul><li><a href="/attractions/index.html">All Attractions</a></li><li><a href="/tours/index.html">Sichuan Tours</a></li><li><a href="/destinations/chengdu/index.html">Chengdu Guide</a></li><li><a href="/attractions/western-sichuan/index.html">Western Sichuan</a></li></ul></div>
+    <div><h2>Plan</h2><ul><li><a href="/sichuan-facts/index.html">Travel Facts</a></li><li><a href="/transportation/index.html">Transportation</a></li><li><a href="/best-time-to-visit-sichuan/index.html">Best Time to Visit</a></li><li><a href="/travel-tips/sichuan-altitude-guide/index.html">Altitude Guide</a></li></ul></div>
+    <div><h2>More</h2><ul><li><a href="/dining/index.html">Food Guide</a></li><li><a href="/travel-tips/index.html">Travel Tips</a></li><li><a href="/tours/index.html">Request a Quote</a></li><li><a href="/contact/index.html">Contact Us</a></li></ul></div>
+    <div><h2>Article Topics</h2><ul><li><a href="/travel-articles/index.html">All Travel Articles</a></li><li><a href="/travel-articles/itineraries/index.html">Itineraries</a></li><li><a href="/travel-articles/seasonal-travel/index.html">Seasonal Travel</a></li><li><a href="/travel-articles/travel-planning/index.html">Travel Planning</a></li><li><a href="/travel-articles/culture-history/index.html">Culture & History</a></li><li><a href="/travel-articles/food-culture/index.html">Food & Local Life</a></li></ul></div>
+  </div><div class="footer-bottom"><span>© 2026 Sichuan Journey. All rights reserved.</span><span>Travel conditions, ticket rules and opening hours can change. Check official sources before departure.</span><span><a href="/editorial-policy/index.html">Editorial Policy</a><a href="/privacy-policy/index.html">Privacy Policy</a><a href="/terms/index.html">Terms of Service</a></span></div></div></footer>
+
+<script src="/app.js"></script>
+
+</body>
+</html>

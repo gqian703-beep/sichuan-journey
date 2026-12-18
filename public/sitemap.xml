@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <!-- Homepage -->
+  <url><loc>https://sichuanjourney.com/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+
+  <!-- Main Sections -->
+  <url><loc>https://sichuanjourney.com/attractions/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://sichuanjourney.com/tours/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://sichuanjourney.com/destinations/chengdu/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://sichuanjourney.com/dining/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sichuanjourney.com/travel-articles/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sichuanjourney.com/travel-tips/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sichuanjourney.com/sichuan-facts/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sichuanjourney.com/transportation/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sichuanjourney.com/best-time-to-visit-sichuan/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sichuanjourney.com/contact/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+
+  <!-- Individual Attractions -->
+  <url><loc>https://sichuanjourney.com/attractions/chengdu-panda-base/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sichuanjourney.com/attractions/jiuzhaigou-valley/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sichuanjourney.com/attractions/huanglong/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sichuanjourney.com/attractions/sanxingdui-museum/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sichuanjourney.com/attractions/leshan-giant-buddha/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sichuanjourney.com/attractions/mount-emei/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sichuanjourney.com/attractions/dujiangyan-qingcheng/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sichuanjourney.com/attractions/daocheng-yading/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sichuanjourney.com/attractions/mount-siguniang/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sichuanjourney.com/attractions/western-sichuan/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+
+  <!-- Tour Pages -->
+  <url><loc>https://sichuanjourney.com/tours/5-day-chengdu-unesco-tour/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sichuanjourney.com/tours/5-day-jiuzhaigou-huanglong-tour/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sichuanjourney.com/tours/8-day-sichuan-highlights-tour/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sichuanjourney.com/tours/western-sichuan-loop/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+
+  <!-- Travel Articles -->
+  <url><loc>https://sichuanjourney.com/travel-articles/itineraries/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://sichuanjourney.com/travel-articles/seasonal-travel/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://sichuanjourney.com/travel-articles/travel-planning/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://sichuanjourney.com/travel-articles/culture-history/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://sichuanjourney.com/travel-articles/food-culture/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+
+  <!-- Travel Tips -->
+  <url><loc>https://sichuanjourney.com/travel-tips/sichuan-altitude-guide/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+
+  <!-- Legal / Policies -->
+  <url><loc>https://sichuanjourney.com/editorial-policy/</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://sichuanjourney.com/privacy-policy/</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://sichuanjourney.com/terms/</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+
+  <url>
+    <loc>https://sichuanjourney.com/travel-articles/travel-planning/how-to-plan-a-sichuan-trip/</loc>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://sichuanjourney.com/travel-articles/travel-planning/what-to-pack-for-a-sichuan-trip/</loc>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://sichuanjourney.com/travel-articles/itineraries/how-to-spend-3-days-in-sichuan/</loc>
+    <lastmod>2026-11-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://sichuanjourney.com/travel-articles/itineraries/4-days-in-sichuan/</loc>
+    <lastmod>2026-11-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://sichuanjourney.com/travel-articles/seasonal-travel/sichuan-autumn-best-destinations/</loc>
+    <lastmod>2026-11-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://sichuanjourney.com/travel-articles/seasonal-travel/best-season-to-visit-sichuan-first-time-travelers/</loc>
+    <lastmod>2026-11-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://sichuanjourney.com/travel-articles/culture-history/three-kingdoms-sichuan-history-sites/</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://sichuanjourney.com/travel-articles/culture-history/qin-conquest-sichuan-history/</loc>
+    <lastmod>2026-11-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://sichuanjourney.com/travel-articles/food-culture/why-is-sichuan-food-so-spicy/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://sichuanjourney.com/travel-articles/food-culture/what-makes-sichuan-cuisine-different/</loc>
+    <lastmod>2026-11-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://sichuanjourney.com/travel-articles/itineraries/6-days-in-sichuan-itinerary/</loc>
+    <lastmod>2026-11-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://sichuanjourney.com/travel-articles/seasonal-travel/sichuan-winter-snow-scenery/</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://sichuanjourney.com/travel-articles/itineraries/choose-first-sichuan-travel-route/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://sichuanjourney.com/travel-articles/seasonal-travel/sichuan-travel-by-season/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://sichuanjourney.com/travel-articles/culture-history/why-sichuan-is-called-land-of-abundance/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://sichuanjourney.com/travel-articles/culture-history/why-are-sanxingdui-bronze-masks-so-unusual/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://sichuanjourney.com/travel-articles/food-culture/how-did-sichuan-become-one-of-chinas-most-famous-food-regions/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://sichuanjourney.com/travel-articles/food-culture/difference-between-sichuan-cuisine-and-chongqing-cuisine/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://sichuanjourney.com/travel-articles/travel-planning/what-to-know-before-traveling-to-sichuan/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://sichuanjourney.com/travel-articles/travel-planning/is-sichuan-suitable-for-first-time-visitors-to-china/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://sichuanjourney.com/travel-articles/travel-planning/how-much-does-a-trip-to-sichuan-cost/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://sichuanjourney.com/travel-articles/travel-planning/a-practical-sichuan-itinerary-for-travelers-with-limited-vacation-time/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://sichuanjourney.com/travel-articles/seasonal-travel/sichuan-in-december-winter-scenery-snow-travel-planning/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url><loc>https://sichuanjourney.com/travel-articles/itineraries/all/</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://sichuanjourney.com/travel-articles/seasonal-travel/all/</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://sichuanjourney.com/travel-articles/travel-planning/all/</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://sichuanjourney.com/travel-articles/culture-history/all/</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://sichuanjourney.com/travel-articles/food-culture/all/</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+
+  <!-- About Page -->
+  <url><loc>https://sichuanjourney.com/about/</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+
+  <!-- Additional Travel Article -->
+  <url><loc>https://sichuanjourney.com/travel-articles/itineraries/10-days-in-sichuan-independent-travel-itinerary/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+</urlset>

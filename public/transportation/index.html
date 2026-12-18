@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sichuan Transportation: High-Speed Rail, Flights & Private Cars</title>
+  <meta name="description" content="Compare Sichuan transport options, including high-speed rail, flights, buses, private cars, and self-drive routes, with advice for Jiuzhaigou and Western Sichuan.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://sichuanjourney.com/transportation/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Sichuan Transportation: High-Speed Rail, Flights & Private Cars">
+  <meta property="og:description" content="Compare trains, flights, buses, private transfers and self-drive routes across Sichuan.">
+  <meta property="og:url" content="https://sichuanjourney.com/transportation/">
+  <meta property="og:image" content="https://sichuanjourney.com/images/og-default.jpg">
+  
+  <!-- 全站公共 CSS -->
+  <link rel="stylesheet" href="/style.css">
+  
+  <style>
+    /* 页面专属排版 */
+    .hero { min-height: 540px; display: flex; align-items: center; background: linear-gradient(90deg, rgba(23,33,43,.85), rgba(23,33,43,.5)), url("/images/train.jpg") center/cover; }
+    .hero-inner { padding: 86px 0; max-width: 790px; }
+    .hero h1 { font-size: clamp(38px,5.2vw,62px); line-height: 1.08; margin: 18px 0; color: #fff; }
+    .hero p { font-size: 18px; max-width: 700px; color: rgba(255,255,255,.9); margin: 0 0 30px; }
+    .hero .eyebrow { color: #f0b8b2; }
+    .btn-alt { background: transparent; border: 1px solid rgba(255,255,255,.6); color: #fff; margin-left: 10px; }
+    .btn-alt:hover { background: #fff; color: var(--dark); }
+
+    /* 顶部快讯条 */
+    .quickbar { background: var(--cream); border-bottom: 1px solid var(--line); }
+    .quickbar-inner { display: flex; gap: 24px; align-items: center; justify-content: space-between; padding: 17px 0; flex-wrap: wrap; }
+    .quickbar strong { font-size: 13px; color: var(--brand); text-transform: uppercase; letter-spacing: .05em; }
+    .quickbar span { font-size: 14px; color: var(--muted); font-weight: 600; }
+
+    .section { padding: 64px 0; border-top: 1px solid var(--line); }
+    .pale { background: var(--cream); }
+    .intro { max-width: 880px; margin-bottom: 44px; }
+    .section h2 { font-size: clamp(27px,3vw,37px); line-height: 1.2; margin: 10px 0 15px; }
+    .section p { font-size: 17px; color: var(--muted); margin-bottom: 16px; line-height: 1.7; }
+
+    /* 卡片网格 */
+    .grid3 { display: grid; grid-template-columns: repeat(3,1fr); gap: 20px; margin: 30px 0 40px; }
+    .tip-card { border: 1px solid var(--line); padding: 25px; border-radius: 10px; background: #fff; }
+    .tip-card .num { font-size: 12px; letter-spacing: 1.5px; color: var(--brand); font-weight: 800; text-transform: uppercase; }
+    .tip-card h3 { font-size: 19px; margin: 10px 0; }
+    .tip-card p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.6; }
+
+    /* 图文分栏 */
+    .split { display: grid; grid-template-columns: 1fr 1fr; gap: 45px; align-items: center; margin-top: 30px; }
+    .split.reverse { direction: rtl; }
+    .split.reverse > * { direction: ltr; }
+    .split img { width: 100%; height: 380px; object-fit: cover; border-radius: 12px; }
+    .split h2 { margin-top: 10px; }
+    .split h3 { font-size: 22px; margin: 25px 0 10px; }
+    .split ul { padding-left: 20px; color: var(--muted); line-height: 1.8; margin-bottom: 20px; }
+    .split li { margin-bottom: 8px; }
+
+    .note { padding: 18px 20px; background: var(--brand-soft); border-left: 4px solid var(--brand); border-radius: 0 8px 8px 0; margin: 22px 0; color: var(--brand-dark); font-size: 15px; }
+    .note strong { color: var(--brand-dark); }
+
+    .tablebox { overflow-x: auto; border: 1px solid var(--line); border-radius: 9px; background: #fff; margin: 25px 0; }
+    table { border-collapse: collapse; width: 100%; min-width: 650px; }
+    th, td { text-align: left; padding: 15px 18px; border-bottom: 1px solid var(--line); vertical-align: top; font-size: 15px; }
+    th { background: var(--brand-soft); color: var(--brand); font-weight: 700; }
+    tr:last-child td { border: 0; }
+
+    .faq-item { padding: 20px 0; border-bottom: 1px solid var(--line); max-width: 900px; }
+    .faq-item h3 { font-size: 18px; margin: 0 0 10px; }
+    .faq-item p { color: var(--muted); font-size: 15px; margin: 0; line-height: 1.6; }
+
+    .banner { background: var(--dark); color: #fff; border-radius: 14px; padding: 45px; display: flex; justify-content: space-between; align-items: center; gap: 30px; }
+    .banner h2 { color: #fff; margin: 0 0 10px; font-size: 30px; }
+    .banner p { color: rgba(255,255,255,.85); margin: 0; max-width: 650px; }
+    .banner .btn { white-space: nowrap; }
+
+    @media(max-width:800px){ .grid3 { grid-template-columns: 1fr 1fr; } .split, .split.reverse { grid-template-columns: 1fr; gap: 25px; } .split img { height: 300px; } .banner { display: block; text-align: center; padding: 35px; } .banner .btn { margin-top: 20px; } }
+    @media(max-width:600px){ .grid3 { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+<script src="/nav.js"></script>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <p class="eyebrow">Plan the route · Choose the right ride</p>
+        <h1>Sichuan Transportation Guide</h1>
+        <p>Compare high-speed trains, domestic flights, buses, private cars and self-drive travel — with practical route advice for Chengdu, Jiuzhaigou and Western Sichuan.</p>
+        <div style="display:flex; gap:10px; flex-wrap:wrap;">
+          <a class="btn btn-primary" href="#compare">Compare Transport Options</a>
+          <a class="btn btn-alt" href="/tours/index.html">Explore Sichuan Tours</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick Bar -->
+    <div class="quickbar">
+      <div class="container quickbar-inner">
+        <strong>Transport at a Glance</strong>
+        <span>Rail for major connections</span>
+        <span>Flights for long distances</span>
+        <span>Private cars for flexible routes</span>
+        <span>Allow time for mountain roads</span>
+      </div>
+    </div>
+
+    <!-- Intro -->
+    <section class="section container" id="compare">
+      <div class="intro">
+        <p class="eyebrow">Getting around Sichuan</p>
+        <h2>Which is the best way to travel around Sichuan?</h2>
+        <p>There is no single best transport option for every itinerary. High-speed rail is often convenient between connected cities, flights can save time on longer journeys, and private cars are useful when destinations are spread across mountain regions. Buses can be a budget option on established routes, while self-driving offers flexibility but requires careful preparation for long, winding roads.</p>
+      </div>
+      
+      <div class="grid3">
+        <div class="tip-card"><div class="num">01 / Rail</div><h3>High-speed trains</h3><p>Best for major cities and destinations connected to the railway network.</p></div>
+        <div class="tip-card"><div class="num">02 / Air</div><h3>Domestic flights</h3><p>Useful for long distances when flight schedules and airport transfers work.</p></div>
+        <div class="tip-card"><div class="num">03 / Private Car</div><h3>Private cars with drivers</h3><p>Ideal for flexible multi-stop routes, remote areas and groups with luggage.</p></div>
+        <div class="tip-card"><div class="num">04 / Bus</div><h3>Intercity buses</h3><p>Can connect transport hubs and towns at a relatively economical cost.</p></div>
+        <div class="tip-card"><div class="num">05 / Self-Drive</div><h3>Rental cars</h3><p>Offer independence but require valid driving authorization and road experience.</p></div>
+        <div class="tip-card"><div class="num">06 / Combination</div><h3>Mixed transport</h3><p>Combine rail or air with local transfers for a balanced itinerary.</p></div>
+      </div>
+    </section>
+
+    <!-- Comparison Table -->
+    <section class="section pale">
+      <div class="container">
+        <div class="intro">
+          <p class="eyebrow">Compare your options</p>
+          <h2>Sichuan transport options at a glance</h2>
+          <p>Choose based on route, budget, schedule and the amount of flexibility you need.</p>
+        </div>
+        <div class="tablebox">
+          <table>
+            <thead><tr><th>Transport</th><th>Best suited to</th><th>Advantages</th><th>Points to consider</th></tr></thead>
+            <tbody>
+              <tr><td><b>High-speed train</b></td><td>Major cities and rail corridors</td><td>Comfortable and generally predictable journey times.</td><td>Stations may be outside the city centre; popular departures can sell out; onward transfers may be needed.</td></tr>
+              <tr><td><b>Domestic flight</b></td><td>Long distances with useful direct services</td><td>Can reduce time spent travelling overland.</td><td>Include airport transfers, check-in, baggage and possible weather disruption.</td></tr>
+              <tr><td><b>Intercity bus</b></td><td>Selected towns and places without convenient rail links</td><td>Often economical and point-to-point.</td><td>Schedules may be limited; journey times depend on traffic and road conditions.</td></tr>
+              <tr><td><b>Private car + driver</b></td><td>Scenic routes, families and multi-stop journeys</td><td>Flexible stops, door-to-door service and easier luggage handling.</td><td>Confirm vehicle, driver, inclusions, overtime, insurance and cancellation terms.</td></tr>
+              <tr><td><b>Self-drive rental</b></td><td>Experienced independent road travelers</td><td>Control over pace, stops and overnight locations.</td><td>Check licence recognition, rental restrictions, insurance, parking and mountain-road conditions.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="note"><strong>Compare the whole journey, not just the ticket.</strong> Door-to-door time includes getting to the station or airport, check-in or security, waiting and the final transfer.</div>
+      </div>
+    </section>
+
+    <!-- Rail Section -->
+    <section class="section">
+      <div class="container">
+        <div class="split">
+          <div>
+            <p class="eyebrow">01 · High-speed rail</p>
+            <h2>Use trains for convenient city-to-city travel</h2>
+            <p>Chengdu is the main rail gateway for many visitors. High-speed rail connects the city with a growing network of destinations in Sichuan and beyond. It works best when both ends of the journey are reasonably close to a station.</p>
+            <h3>Booking and station tips</h3>
+            <ul>
+              <li>Check schedules and fares through China Railway’s official 12306 website or app.</li>
+              <li>Foreign travelers should complete passport identity verification and use the same passport for booking and travel.</li>
+              <li>Arrive early enough for station security and boarding procedures.</li>
+              <li>Check the exact station name; a city may have more than one railway station.</li>
+              <li>Allow time for station-to-hotel transfers at both ends.</li>
+            </ul>
+            <div class="note">Train schedules, ticket-release timing and booking rules can change. Verify current details on 12306 before making connecting reservations.</div>
+          </div>
+          <img src="/images/train.jpg" alt="Passenger train travelling through a green landscape" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!-- Flight Section -->
+    <section class="section pale">
+      <div class="container">
+        <div class="split reverse">
+          <img src="/images/flight.jpg" alt="Passenger aircraft above clouds" loading="lazy">
+          <div>
+            <p class="eyebrow">02 · Domestic flights</p>
+            <h2>Consider flights when overland travel is lengthy</h2>
+            <p>Flights can help on long-distance journeys, particularly when a direct service saves substantial road or rail time. Chengdu is the main aviation gateway, while some regional destinations have their own airports. A flight is not automatically the fastest door-to-door option.</p>
+            <h3>Before choosing a flight</h3>
+            <ul>
+              <li>Compare airport access, check-in, baggage collection and onward transport.</li>
+              <li>Check how far the destination airport is from your hotel or intended stop.</li>
+              <li>Build flexibility into connections, especially before a long road transfer.</li>
+              <li>Review baggage allowances, change rules and disruption policies.</li>
+              <li>For high-elevation airports, follow airline guidance and plan your arrival schedule carefully.</li>
+            </ul>
+            <div class="note">Mountain weather can affect regional flight operations. Avoid scheduling a critical same-day international departure immediately after a flight from a remote area.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Private Car Section -->
+    <section class="section">
+      <div class="container">
+        <div class="split">
+          <div>
+            <p class="eyebrow">03 · Private cars</p>
+            <h2>Choose a private car for flexible scenic routes</h2>
+            <p>A private vehicle with a local driver is often practical when several destinations need to be connected, public transport is infrequent, or travelers have luggage. It also makes planned stops and schedule adjustments easier.</p>
+            <h3>Confirm these details before booking</h3>
+            <ul>
+              <li>Vehicle type, passenger capacity and luggage space.</li>
+              <li>Whether fuel, tolls, parking and the driver’s meals or accommodation are included.</li>
+              <li>Daily driving limits, overtime charges and the plan for road closures.</li>
+              <li>Whether language support or a separate licensed guide is included.</li>
+              <li>Insurance, vehicle licensing and cancellation terms.</li>
+            </ul>
+            <div class="note"><strong>A driver and a tour guide are not necessarily the same service.</strong> Confirm whether guiding, interpretation and language support are included.</div>
+            <p>Private transport is particularly useful for trips to <a href="/attractions/jiuzhaigou-valley/index.html" style="color:var(--brand); font-weight:bold;">Jiuzhaigou</a> and multi-day journeys through <a href="/attractions/western-sichuan/index.html" style="color:var(--brand); font-weight:bold;">Western Sichuan</a>.</p>
+          </div>
+          <img src="/images/minivan.jpg" alt="Mountain road winding through a scenic landscape" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!-- Buses & Self-drive Section -->
+    <section class="section pale">
+      <div class="container">
+        <div class="intro">
+          <p class="eyebrow">04 · Buses and self-drive</p>
+          <h2>When do buses or rental cars make sense?</h2>
+          <p>Both can work, but they usually require more independent planning than a pre-arranged private transfer.</p>
+        </div>
+        <div class="grid3" style="grid-template-columns: repeat(2,1fr); margin-bottom:25px;">
+          <div class="tip-card">
+            <h3>Intercity buses</h3>
+            <p>Useful where a scheduled service connects Chengdu or another hub with a county town or scenic-area gateway. Confirm departure station, destination stop, frequency, luggage rules and last return service.</p>
+          </div>
+          <div class="tip-card">
+            <h3>Local buses and shuttles</h3>
+            <p>May connect stations, towns and visitor areas. Services can be seasonal or limited, so check current timetables and keep a backup for the final leg.</p>
+          </div>
+          <div class="tip-card">
+            <h3>Self-drive rental</h3>
+            <p>Suitable only when you meet mainland China driving requirements and are comfortable with local navigation, parking and long-distance driving. Confirm licence eligibility before booking.</p>
+          </div>
+          <div class="tip-card">
+            <h3>Mountain-road driving</h3>
+            <p>Western Sichuan routes can involve steep gradients, winding roads, variable weather and long gaps between services. Avoid night driving where possible and plan for fatigue.</p>
+          </div>
+        </div>
+        <div class="note">Do not assume an international driving permit alone authorizes you to drive in mainland China. Check current legal requirements with the relevant authorities and rental company.</div>
+      </div>
+    </section>
+
+    <!-- Key Routes -->
+    <section class="section">
+      <div class="container">
+        <div class="intro">
+          <p class="eyebrow">05 · Key routes</p>
+          <h2>How to reach Jiuzhaigou and Western Sichuan</h2>
+          <p>These journeys need more planning than a straightforward city-to-city rail trip. The right option depends on dates, transfer times, road conditions and how many stops you want to make.</p>
+        </div>
+        <div class="split">
+          <div>
+            <h3>Chengdu to Jiuzhaigou</h3>
+            <p>For most independent travelers, a high-speed train from Chengdu to Huanglong Jiuzhai Station followed by a road shuttle is a strong option. The train station is not at the park entrance: the final road transfer is a necessary part of the journey. Direct coaches and private transfers are alternatives for travelers who prefer fewer changes or flexible stops.</p>
+            <ul>
+              <li><b>Train + shuttle:</b> fast rail leg, then roughly two hours by road from Huanglong Jiuzhai Station; check connecting shuttle availability for your arrival.</li>
+              <li><b>Direct coach:</b> avoids a station change but takes much longer and depends on the current service schedule.</li>
+              <li><b>Private car:</b> offers hotel pickup and flexibility, but road time varies with traffic, weather and stops.</li>
+            </ul>
+            <p>See the <a href="/attractions/jiuzhaigou-valley/index.html" style="color:var(--brand); font-weight:bold;">Jiuzhaigou travel guide</a> for destination planning.</p>
+          </div>
+          <img src="/images/sichuan-road.jpg" alt="Mountain valley landscape" loading="lazy">
+        </div>
+        
+        <div class="tablebox" style="margin-top:35px;">
+          <table>
+            <thead><tr><th>Route</th><th>Transport approach</th><th>Planning priority</th></tr></thead>
+            <tbody>
+              <tr><td>Chengdu → Jiuzhaigou</td><td>High-speed train + shuttle, direct coach or private transfer.</td><td>Match train arrival with shuttle departure; station-to-valley transfer is not optional.</td></tr>
+              <tr><td>Chengdu → Huanglong / Jiuzhaigou area</td><td>Rail and road transfer or a multi-stop private road itinerary.</td><td>Check which station or airport serves your overnight location.</td></tr>
+              <tr><td>Chengdu → Western Sichuan</td><td>Private driver, organized tour or carefully planned self-drive.</td><td>Long mountain-road days, weather, road conditions and overnight stops.</td></tr>
+              <tr><td>Western Sichuan multi-stop loop</td><td>Dedicated vehicle or experienced self-drive plan.</td><td>Fuel, road closures, driver fatigue, accommodation and schedule flexibility.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="note"><strong>Important:</strong> Route times and services change. Check 12306, coach operators, shuttle providers and road conditions for your exact travel date. Do not build a tight train or flight connection around an estimated mountain-road arrival.</div>
+      </div>
+    </section>
+
+    <!-- FAQs -->
+    <section class="section pale">
+      <div class="container">
+        <div class="intro">
+          <p class="eyebrow">Frequently asked questions</p>
+          <h2>Sichuan transportation FAQs</h2>
+        </div>
+        <div class="faq-list" style="max-width:900px;">
+          <div class="faq-item"><h3>What is the best way to get around Sichuan?</h3><p>It depends on the route. High-speed rail is convenient between connected cities, flights can help over long distances, and private cars are useful for multi-stop scenic routes and areas with limited public transport. Many itineraries work best with a combination.</p></div>
+          <div class="faq-item"><h3>Can I travel from Chengdu to Jiuzhaigou by high-speed train?</h3><p>You can take a high-speed train from Chengdu to Huanglong Jiuzhai Station, then continue by road shuttle or private transfer. The station is not at the scenic-area entrance, so include the final transfer in your schedule.</p></div>
+          <div class="faq-item"><h3>Is a private car worth it in Sichuan?</h3><p>It can be worthwhile when visiting several destinations, travelling with family or luggage, or exploring areas where public transport is limited. Compare the full quote and confirm inclusions before booking.</p></div>
+          <div class="faq-item"><h3>Can foreign visitors rent a car and drive in Sichuan?</h3><p>Eligibility depends on current mainland China licence rules and the documents accepted by the rental company. An international driving permit alone should not be assumed sufficient. Verify legal requirements before booking.</p></div>
+          <div class="faq-item"><h3>Are buses a good option for traveling around Sichuan?</h3><p>Buses can be economical on established routes, but frequency, departure locations and journey times vary. They may be less convenient for multi-stop itineraries or tight schedules.</p></div>
+          <div class="faq-item"><h3>How much time should I allow for mountain-road transfers?</h3><p>Allow more time than a simple map estimate suggests. Weather, roadworks, traffic controls, stops and winding roads all affect journey times. Avoid scheduling an important flight or train immediately after a long mountain transfer.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section container">
+      <div class="banner">
+        <div>
+          <h2>Need help connecting Sichuan’s highlights?</h2>
+          <p>Choose a route that fits your travel dates, preferred pace and comfort level. Explore itineraries combining city transport with scenic-area transfers.</p>
+        </div>
+        <a class="btn btn-primary" href="/tours/index.html">Explore Sichuan Tours</a>
+      </div>
+    </section>
+
+    <!-- Related -->
+    <section class="section container" style="padding-top:0;">
+      <div class="intro" style="margin-bottom:25px;">
+        <p class="eyebrow">Continue planning</p>
+        <h2>Related Sichuan travel guides</h2>
+      </div>
+      <div class="grid3" style="margin-bottom:0;">
+        <div class="tip-card">
+          <h3><a href="/sichuan-facts/index.html" style="color:var(--brand);">Sichuan Travel Facts</a></h3>
+          <p>Useful practical information before arranging your trip.</p>
+        </div>
+        <div class="tip-card">
+          <h3><a href="/attractions/jiuzhaigou-valley/index.html" style="color:var(--brand);">Jiuzhaigou Guide</a></h3>
+          <p>Plan transport connections to one of Sichuan’s best-known scenic areas.</p>
+        </div>
+        <div class="tip-card">
+          <h3><a href="/attractions/western-sichuan/index.html" style="color:var(--brand);">Western Sichuan Guide</a></h3>
+          <p>Explore route ideas and transport considerations for mountain destinations.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 全站统一页脚 -->
+  <footer class="site-footer"><div class="container"><div class="footer-grid">
+    <div><a class="footer-brand" href="/index.html">Sichuan<span>Journey</span></a><p>An independent travel guide to Sichuan, helping international visitors compare attractions, routes, food and practical travel information.</p></div>
+    <div><h2>Explore</h2><ul><li><a href="/attractions/index.html">All Attractions</a></li><li><a href="/tours/index.html">Sichuan Tours</a></li><li><a href="/destinations/chengdu/index.html">Chengdu Guide</a></li><li><a href="/attractions/western-sichuan/index.html">Western Sichuan</a></li></ul></div>
+    <div><h2>Plan</h2><ul><li><a href="/sichuan-facts/index.html">Travel Facts</a></li><li><a href="/transportation/index.html">Transportation</a></li><li><a href="/best-time-to-visit-sichuan/index.html">Best Time to Visit</a></li><li><a href="/travel-tips/sichuan-altitude-guide/index.html">Altitude Guide</a></li></ul></div>
+    <div><h2>More</h2><ul><li><a href="/dining/index.html">Food Guide</a></li><li><a href="/travel-tips/index.html">Travel Tips</a></li><li><a href="/tours/index.html">Request a Quote</a></li><li><a href="/contact/index.html">Contact Us</a></li></ul></div>
+    <div><h2>Article Topics</h2><ul><li><a href="/travel-articles/index.html">All Travel Articles</a></li><li><a href="/travel-articles/itineraries/index.html">Itineraries</a></li><li><a href="/travel-articles/seasonal-travel/index.html">Seasonal Travel</a></li><li><a href="/travel-articles/travel-planning/index.html">Travel Planning</a></li><li><a href="/travel-articles/culture-history/index.html">Culture & History</a></li><li><a href="/travel-articles/food-culture/index.html">Food & Local Life</a></li></ul></div>
+  </div><div class="footer-bottom"><span>© 2026 Sichuan Journey. All rights reserved.</span><span>Travel conditions, ticket rules and opening hours can change. Check official sources before departure.</span><span><a href="/editorial-policy/index.html">Editorial Policy</a><a href="/privacy-policy/index.html">Privacy Policy</a><a href="/terms/index.html">Terms of Service</a></span></div></div></footer>
+  <script src="/app.js"></script>
+</body>
+</html>

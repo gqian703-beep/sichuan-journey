@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sichuan Tours: Panda, Jiuzhaigou, UNESCO & Western Sichuan</title>
+  <meta name="description" content="Compare Sichuan tour ideas by duration and theme, from panda and UNESCO routes to Jiuzhaigou and Western Sichuan loops. Request a custom quote.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://sichuanjourney.com/tours/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sichuan Tours: Panda, Jiuzhaigou, UNESCO & Western Sichuan">
+  <meta property="og:description" content="Compare Sichuan tour ideas by duration and theme, then find a route that fits your interests and schedule.">
+  <meta property="og:url" content="https://sichuanjourney.com/tours/">
+  <meta property="og:image" content="https://sichuanjourney.com/images/og-default.jpg">
+  
+  <!-- 引入全局 CSS -->
+  <link rel="stylesheet" href="/style.css">
+  
+  <style>
+    /* 页面专属样式 */
+    .hero { min-height: 480px; display: flex; align-items: center; background: linear-gradient(90deg, rgba(23,33,43,.9), rgba(23,33,43,.6) 55%, rgba(23,33,43,.2)), url("/images/hero.jpg") center/cover; }
+    .hero-in { padding: 82px 0; max-width: 780px; }
+    .hero h1 { font-size: clamp(40px,6vw,65px); line-height: 1.08; letter-spacing: -1.7px; margin: 0 0 20px; color: #fff; }
+    .hero p { font-size: 18px; color: rgba(255,255,255,.9); max-width: 710px; margin: 0 0 27px; }
+    .hero .eyebrow { color: #f0b8b2; }
+    .btn-outline-white { background: transparent; border: 1px solid rgba(255,255,255,.6); margin-left: 10px; }
+    .btn-outline-white:hover { background: #fff; color: var(--dark); border-color: #fff; }
+
+    .value-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 18px; margin-top: 35px; text-align: left; }
+    .value { border: 1px solid var(--line); border-radius: 6px; padding: 21px; background: #fff; }
+    .value b { display: block; color: var(--brand); margin-bottom: 5px; font-size: 16px; }
+    .value p { font-size: 13px; color: var(--muted); margin: 0; }
+
+    .routes { background: var(--cream); padding: 70px 0 78px; }
+    .section-head { display: flex; justify-content: space-between; align-items: end; gap: 25px; margin-bottom: 27px; }
+    .section-head p { max-width: 560px; color: var(--muted); margin: 0; }
+    .grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 22px; }
+    
+    .tour { display: grid; grid-template-columns: 40% 60%; background: #fff; border: 1px solid var(--line); border-radius: 7px; overflow: hidden; min-height: 275px; transition: transform .2s; }
+    .tour:hover { transform: translateY(-3px); box-shadow: var(--shadow); }
+    .photo { min-height: 100%; background: #dce3df; }
+    .photo img { width: 100%; height: 100%; object-fit: cover; }
+    .content { padding: 22px 23px; display: flex; flex-direction: column; align-items: flex-start; }
+    .tags { display: flex; gap: 7px; flex-wrap: wrap; margin-bottom: 11px; }
+    .tag { font-size: 10px; letter-spacing: .7px; text-transform: uppercase; font-weight: 850; background: var(--brand-soft); color: var(--brand); padding: 5px 8px; border-radius: 3px; }
+    .tag.alt { background: #edf1ed; color: #4d6254; }
+    .tour h3 { font-size: 21px; line-height: 1.22; margin: 0 0 9px; }
+    .tour p { font-size: 14px; color: var(--muted); margin: 0 0 13px; }
+    .focus { font-size: 12px; color: #56635b; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 10px 0; margin-bottom: 15px; width: 100%; }
+    .focus b { color: var(--dark); }
+    .tour-link { color: var(--brand); font-size: 13px; font-weight: 850; margin-top: auto; }
+    .note { margin-top: 22px; background: #fff; border-left: 3px solid var(--brand); padding: 16px 19px; font-size: 13px; color: var(--muted); }
+    .note b { color: var(--dark); }
+
+    .tablebox { overflow-x: auto; border: 1px solid var(--line); border-radius: 6px; }
+    table { border-collapse: collapse; width: 100%; min-width: 680px; font-size: 14px; }
+    th, td { text-align: left; padding: 14px 16px; border-bottom: 1px solid var(--line); }
+    th { background: var(--cream); font-size: 11px; text-transform: uppercase; letter-spacing: .6px; color: #526057; }
+    td:first-child { font-weight: 800; }
+    tr:last-child td { border: 0; }
+    .tablelink { color: var(--brand); font-weight: 750; }
+
+    .choose { background: #f8f7f3; padding: 70px 0; }
+    .choosegrid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
+    .choose p { color: var(--muted); }
+    .checks { list-style: none; padding: 0; margin: 20px 0; }
+    .checks li { padding: 10px 0; border-bottom: 1px solid var(--line); font-size: 14px; }
+    .checks li::before { content: "✓"; color: var(--brand); font-weight: 900; margin-right: 10px; }
+    .chooseimg { height: 370px; border-radius: 7px; overflow: hidden; }
+
+    .process { padding: 72px 0; }
+    .steps { display: grid; grid-template-columns: repeat(3,1fr); gap: 18px; margin-top: 25px; }
+    .step { padding: 22px; border: 1px solid var(--line); border-radius: 6px; background: #fff; }
+    .num { font-size: 12px; color: var(--brand); font-weight: 900; letter-spacing: 1px; }
+    .step h3 { font-size: 18px; margin: 7px 0; }
+    .step p { font-size: 14px; color: var(--muted); margin: 0; }
+
+    .cta { background: var(--dark); color: #fff; text-align: center; padding: 68px 0; }
+    .cta h2 { font-size: clamp(30px,4vw,42px); margin: 0 0 12px; color: #fff; }
+    .cta p { max-width: 720px; margin: 0 auto 23px; color: rgba(255,255,255,.8); }
+
+    .faq-list { max-width: 850px; margin-top: 22px; }
+    .faqitem { padding: 18px 0; border-bottom: 1px solid var(--line); }
+    .faqitem h3 { font-size: 17px; margin: 0 0 7px; }
+    .faqitem p { font-size: 14px; color: var(--muted); margin: 0; }
+
+    @media(max-width:900px){ .tour { grid-template-columns: 1fr; } .photo { height: 185px; } .section-head { display: block; } .section-head>p { margin-top: 12px; } }
+    @media(max-width:650px){ .outline { margin: 10px 0 0; } .value-grid, .grid, .steps { grid-template-columns: 1fr; } .choosegrid { grid-template-columns: 1fr; gap: 20px; } .chooseimg { height: 245px; grid-row: 1; } }
+  </style>
+</head>
+<body>
+<script src="/nav.js"></script>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-in">
+        <p class="eyebrow">Private journeys across Sichuan</p>
+        <h1>Sichuan Tours for<br>Every Kind of Journey</h1>
+        <p>Compare tour ideas by duration, destination and travel theme—from panda and UNESCO heritage experiences to Jiuzhaigou's famous lakes and the dramatic landscapes of Western Sichuan.</p>
+        <a class="btn btn-primary" href="#tour-options">Compare Tour Options</a>
+        <a class="btn btn-outline btn-outline-white" href="/contact/index.html">Request a Custom Quote</a>
+      </div>
+    </section>
+
+    <!-- Intro -->
+    <section class="section container" style="text-align: center;">
+      <p class="eyebrow">Find the right route for your trip</p>
+      <h2 style="font-size:clamp(29px,4vw,41px); line-height:1.2; letter-spacing:-.8px; margin:0 0 15px;">Which Sichuan Tour Fits Your Travel Plans?</h2>
+      <p style="max-width:850px; margin:auto; color:var(--muted); font-size:17px;">Sichuan offers very different travel experiences across its cities, heritage sites, national parks and high-altitude mountain regions. Compare the four route concepts below to decide which direction to explore.</p>
+      <div class="value-grid">
+        <div class="value"><b>Choose by duration</b><p>Compare shorter Chengdu-based trips with longer journeys that cover several regions.</p></div>
+        <div class="value"><b>Choose by travel theme</b><p>Prioritize pandas and heritage, dramatic natural scenery or a Western Sichuan road journey.</p></div>
+        <div class="value"><b>Adapt the journey</b><p>Use a suggested route as a starting point and ask about dates, pace and private arrangements.</p></div>
+      </div>
+    </section>
+
+    <!-- Tour Options -->
+    <section class="routes" id="tour-options">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Compare our suggested routes</p>
+            <h2 style="font-size:clamp(29px,4vw,41px); line-height:1.2; margin:0;">Four Sichuan Tour Ideas</h2>
+          </div>
+          <p>These summaries help you shortlist a trip. They are not day-by-day itineraries; open each dedicated tour page for the detailed route and planning information.</p>
+        </div>
+        <div class="grid">
+          <article class="tour">
+            <div class="photo"><img src="/images/panda.jpg" alt="Giant panda among green bamboo" loading="lazy"></div>
+            <div class="content">
+              <div class="tags"><span class="tag">5 days</span><span class="tag alt">Culture & wildlife</span></div>
+              <h3>5-Day Chengdu & UNESCO Tour</h3>
+              <p>A compact introduction to Chengdu and nearby cultural highlights, for travelers who want to combine the panda experience with important heritage attractions.</p>
+              <div class="focus"><b>Focus:</b> Chengdu · Giant pandas · UNESCO heritage</div>
+              <a class="tour-link" href="/tours/5-day-chengdu-unesco-tour/index.html">Explore this tour →</a>
+            </div>
+          </article>
+          
+          <article class="tour">
+            <div class="photo"><img src="/images/jiuzhaigou.jpg" alt="Alpine lake surrounded by forested mountains" loading="lazy"></div>
+            <div class="content">
+              <div class="tags"><span class="tag">5 days</span><span class="tag alt">Nature & scenery</span></div>
+              <h3>5-Day Jiuzhaigou & Huanglong Tour</h3>
+              <p>A focused northern Sichuan journey built around two celebrated scenic areas, ideal for travelers whose priority is alpine lakes, waterfalls and mountain landscapes.</p>
+              <div class="focus"><b>Focus:</b> Jiuzhaigou · Huanglong · Scenic landscapes</div>
+              <a class="tour-link" href="/tours/5-day-jiuzhaigou-huanglong-tour/index.html">Explore this tour →</a>
+            </div>
+          </article>
+          
+          <article class="tour">
+            <div class="photo"><img src="/images/hero.jpg" alt="Layered mountain peaks beneath a bright sky" loading="lazy"></div>
+            <div class="content">
+              <div class="tags"><span class="tag">8 days</span><span class="tag alt">Multi-region highlights</span></div>
+              <h3>8-Day Sichuan Highlights Tour</h3>
+              <p>A broader route concept for visitors who want a varied overview of Sichuan, balancing major highlights across more than one destination area.</p>
+              <div class="focus"><b>Focus:</b> Sichuan highlights · Culture · Nature</div>
+              <a class="tour-link" href="/tours/8-day-sichuan-highlights-tour/index.html">Explore this tour →</a>
+            </div>
+          </article>
+          
+          <article class="tour">
+            <div class="photo"><img src="/images/daocheng.jpg" alt="Snow-capped mountain range in an alpine landscape" loading="lazy"></div>
+            <div class="content">
+              <div class="tags"><span class="tag">9–10 days</span><span class="tag alt">Mountain road journey</span></div>
+              <h3>9–10 Day Western Sichuan Loop</h3>
+              <p>A longer journey for travelers drawn to highland scenery, mountain landscapes and Western Sichuan. Allow more time for road travel and altitude adjustment.</p>
+              <div class="focus"><b>Focus:</b> Western Sichuan · Mountain scenery · Road trip</div>
+              <a class="tour-link" href="/tours/western-sichuan-loop/index.html">Explore this tour →</a>
+            </div>
+          </article>
+        </div>
+        <div class="note"><b>Planning note:</b> Route order, travel time, inclusions and availability should be confirmed on each individual tour page or during your inquiry.</div>
+      </div>
+    </section>
+
+    <!-- Compare Table -->
+    <section class="section container" style="padding: 72px 20px;">
+      <p class="eyebrow">At a glance</p>
+      <h2 style="font-size:clamp(29px,4vw,41px); margin:0 0 15px;">Compare Sichuan Tour Packages</h2>
+      <p style="max-width:780px; color:var(--muted); margin:0 0 24px;">Identify the closest match before opening the detailed tour page. If your dates or interests do not fit one option exactly, ask about adapting the route.</p>
+      <div class="tablebox">
+        <table>
+          <thead><tr><th>Tour idea</th><th>Duration</th><th>Main theme</th><th>Route focus</th><th>Details</th></tr></thead>
+          <tbody>
+            <tr><td>Chengdu & UNESCO</td><td>5 days</td><td>Pandas and cultural heritage</td><td>Chengdu area</td><td><a class="tablelink" href="/tours/5-day-chengdu-unesco-tour/index.html">View tour →</a></td></tr>
+            <tr><td>Jiuzhaigou & Huanglong</td><td>5 days</td><td>National parks and scenery</td><td>Northern Sichuan</td><td><a class="tablelink" href="/tours/5-day-jiuzhaigou-huanglong-tour/index.html">View tour →</a></td></tr>
+            <tr><td>Sichuan Highlights</td><td>8 days</td><td>Multi-region sightseeing</td><td>Multiple areas</td><td><a class="tablelink" href="/tours/8-day-sichuan-highlights-tour/index.html">View tour →</a></td></tr>
+            <tr><td>Western Sichuan Loop</td><td>9–10 days</td><td>Highland and mountain road trip</td><td>Western Sichuan</td><td><a class="tablelink" href="/tours/western-sichuan-loop/index.html">View tour →</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Choose Section -->
+    <section class="choose">
+      <div class="container choosegrid">
+        <div>
+          <p class="eyebrow">A better way to choose</p>
+          <h2 style="font-size:clamp(29px,4vw,41px); line-height:1.2; margin:0 0 15px;">How to Choose Your Sichuan Tour</h2>
+          <p>Before requesting a quote, think about the experience you value most. A shorter trip can work well when you focus on one area; a multi-region journey needs more time for transfers and a comfortable pace.</p>
+          <ul class="checks">
+            <li><b>Available time:</b> Match the trip length to your actual arrival and departure dates.</li>
+            <li><b>Main interests:</b> Decide whether pandas, heritage, lakes or mountain landscapes are your priority.</li>
+            <li><b>Travel pace:</b> Consider sightseeing time versus road transfers.</li>
+            <li><b>Altitude and season:</b> Check elevation, weather and seasonal access.</li>
+            <li><b>Travel style:</b> Share your group size, preferred pace and accommodation expectations.</li>
+          </ul>
+          <a class="btn btn-primary" href="/transportation/index.html">Read Sichuan Transportation Tips</a>
+        </div>
+        <div class="chooseimg">
+          <img src="/images/hero.jpg" alt="Scenic mountain road through a wide natural landscape" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process" id="inquiry">
+      <div class="container">
+        <p class="eyebrow">From first idea to confirmed plan</p>
+        <h2 style="font-size:clamp(29px,4vw,41px); margin:0 0 15px;">How the Custom Tour Inquiry Works</h2>
+        <p style="max-width:780px; color:var(--muted); margin:0 0 24px;">Share the basics of your trip so a route can be assessed against your schedule and interests. A quote should be based on confirmed travel details, not a generic package assumption.</p>
+        <div class="steps">
+          <div class="step">
+            <span class="num">STEP 01</span>
+            <h3>Tell Us Your Plans</h3>
+            <p>Share your preferred dates, number of travelers, available days and the experiences you most want to include.</p>
+          </div>
+          <div class="step">
+            <span class="num">STEP 02</span>
+            <h3>Review a Suitable Route</h3>
+            <p>Use one of the suggested tour ideas as a starting point. Review travel pace, regional transfers and practical fit.</p>
+          </div>
+          <div class="step">
+            <span class="num">STEP 03</span>
+            <h3>Confirm the Details</h3>
+            <p>Before booking, review the final itinerary, inclusions, exclusions, accommodation, transport and total price.</p>
+          </div>
+        </div>
+        <p style="margin-top:25px"><a class="btn btn-primary" href="/contact/index.html">Request a Custom Sichuan Tour Quote</a></p>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+      <div class="container">
+        <p class="eyebrow" style="color:#f0b8b2">Plan around your interests</p>
+        <h2>Not Sure Which Sichuan Tour to Choose?</h2>
+        <p>Tell us how many days you have and what you most want to see. Start with a suggested route or ask about a private itinerary tailored to your travel plans.</p>
+        <a class="btn btn-outline btn-outline-white" style="margin: 0;" href="/contact/index.html">Request a Custom Quote</a>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section container" style="padding: 72px 20px;">
+      <p class="eyebrow">Before you request a quote</p>
+      <h2 style="font-size:clamp(29px,4vw,41px); margin:0 0 15px;">Sichuan Tours: FAQs</h2>
+      <div class="faq-list">
+        <div class="faqitem"><h3>What is the best Sichuan tour for a first-time visitor?</h3><p>It depends on your available time and interests. A Chengdu and UNESCO-focused trip offers a shorter introduction, while an 8-day highlights route allows more time across multiple areas.</p></div>
+        <div class="faqitem"><h3>Are Sichuan tours available as private tours?</h3><p>Share your group size, dates and preferred travel style through the inquiry page so the available private-tour arrangements can be confirmed.</p></div>
+        <div class="faqitem"><h3>How many days do I need for a Sichuan tour?</h3><p>The suggested route ideas range from 5 days to 9–10 days. The right duration depends on the regions you want to visit, transfer times and preferred pace.</p></div>
+        <div class="faqitem"><h3>Can I customize a Sichuan tour itinerary?</h3><p>Use a suggested tour as a starting point and ask about your dates, interests and preferred pace. Changes should be checked for route feasibility, travel time and availability.</p></div>
+        <div class="faqitem"><h3>What should I consider before booking a Western Sichuan tour?</h3><p>Western Sichuan journeys can involve long drives, high elevations and changing weather. Review route details, altitude information, seasonal conditions and physical demands before confirming.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 全站统一页脚 -->
+  <footer class="site-footer"><div class="container"><div class="footer-grid">
+    <div><a class="footer-brand" href="/index.html">Sichuan<span>Journey</span></a><p>An independent travel guide to Sichuan, helping international visitors compare attractions, routes, food and practical travel information.</p></div>
+    <div><h2>Explore</h2><ul><li><a href="/attractions/index.html">All Attractions</a></li><li><a href="/tours/index.html">Sichuan Tours</a></li><li><a href="/destinations/chengdu/index.html">Chengdu Guide</a></li><li><a href="/attractions/western-sichuan/index.html">Western Sichuan</a></li></ul></div>
+    <div><h2>Plan</h2><ul><li><a href="/sichuan-facts/index.html">Travel Facts</a></li><li><a href="/transportation/index.html">Transportation</a></li><li><a href="/best-time-to-visit-sichuan/index.html">Best Time to Visit</a></li><li><a href="/travel-tips/sichuan-altitude-guide/index.html">Altitude Guide</a></li></ul></div>
+    <div><h2>More</h2><ul><li><a href="/dining/index.html">Food Guide</a></li><li><a href="/travel-tips/index.html">Travel Tips</a></li><li><a href="/tours/index.html">Request a Quote</a></li><li><a href="/contact/index.html">Contact Us</a></li></ul></div>
+    <div><h2>Article Topics</h2><ul><li><a href="/travel-articles/index.html">All Travel Articles</a></li><li><a href="/travel-articles/itineraries/index.html">Itineraries</a></li><li><a href="/travel-articles/seasonal-travel/index.html">Seasonal Travel</a></li><li><a href="/travel-articles/travel-planning/index.html">Travel Planning</a></li><li><a href="/travel-articles/culture-history/index.html">Culture & History</a></li><li><a href="/travel-articles/food-culture/index.html">Food & Local Life</a></li></ul></div>
+  </div><div class="footer-bottom"><span>© 2026 Sichuan Journey. All rights reserved.</span><span>Travel conditions, ticket rules and opening hours can change. Check official sources before departure.</span><span><a href="/editorial-policy/index.html">Editorial Policy</a><a href="/privacy-policy/index.html">Privacy Policy</a><a href="/terms/index.html">Terms of Service</a></span></div></div></footer>
+  <script src="/app.js"></script>
+</body>
+</html>

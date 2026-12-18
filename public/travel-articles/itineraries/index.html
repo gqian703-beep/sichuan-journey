@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sichuan Itineraries & Route Guides | Sichuan Journey</title>
+  <meta name="description" content="Discover detailed Sichuan itinerary ideas, from 3-day Chengdu trips to 10-day Western Sichuan road loops. Plan your perfect route.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://sichuanjourney.com/travel-articles/itineraries/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sichuan Itineraries & Route Guides | Sichuan Journey">
+  <meta property="og:description" content="Discover detailed Sichuan itinerary ideas, from short Chengdu breaks to longer regional journeys.">
+  <meta property="og:url" content="https://sichuanjourney.com/travel-articles/itineraries/">
+  <meta property="og:image" content="https://sichuanjourney.com/images/og-default.jpg">
+
+  <!-- 全站公共 CSS -->
+  <link rel="stylesheet" href="/style.css">
+
+  <style>
+    /* 页面专属排版 */
+    .hero { min-height: 490px; display: flex; align-items: center; background: linear-gradient(90deg, rgba(23,33,43,.85), rgba(23,33,43,.5)), url("/images/sichuan-road.jpg") center/cover; }
+    .hero-content { max-width: 720px; padding: 82px 0 88px; }
+    .hero h1 { font-size: clamp(38px,5.4vw,64px); line-height: 1.08; letter-spacing: -1.8px; margin: 0 0 22px; color: #fff; }
+    .hero p { font-size: 17px; line-height: 1.8; color: rgba(255,255,255,.9); max-width: 620px; margin: 0 0 30px; }
+    .hero .eyebrow { color: #f0b8b2; }
+    .btn-alt { background: transparent; border: 1px solid rgba(255,255,255,.6); color: #fff; margin-left: 10px; }
+    .btn-alt:hover { background: #fff; color: var(--dark); }
+
+    .intro { padding: 68px 0 40px; }
+    .intro h2 { font-size: clamp(27px,3vw,37px); line-height: 1.2; margin: 0 0 15px; }
+    .intro-copy { max-width: 800px; color: var(--muted); font-size: 16px; margin-bottom: 30px; }
+
+    .duration-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 16px; margin-top: 30px; }
+    .duration-card { border: 1px solid var(--line); border-radius: 12px; padding: 22px; background: #fff; transition: .2s; display: block; text-decoration: none; color: inherit; }
+    .duration-card:hover { box-shadow: var(--shadow); transform: translateY(-3px); border-color: var(--brand); }
+    .duration-card .days { font-size: 12px; color: var(--brand); font-weight: 800; letter-spacing: 1px; text-transform: uppercase; }
+    .duration-card h3 { font-size: 18px; line-height: 1.3; margin: 9px 0; color: var(--ink); }
+    .duration-card p { font-size: 14px; color: var(--muted); margin: 0; }
+
+    .feature-section { padding: 58px 0 74px; background: var(--cream); border-top: 1px solid var(--line); }
+    .section-head { display: flex; align-items: end; justify-content: space-between; gap: 25px; margin-bottom: 28px; }
+    .section-head p { max-width: 540px; color: var(--muted); font-size: 15px; margin: 0; }
+    .section-head h2 { font-size: clamp(27px,3vw,37px); margin: 10px 0 0; }
+
+    .route-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 22px; }
+    .route-card { background: #fff; border-radius: 12px; overflow: hidden; border: 1px solid var(--line); display: grid; grid-template-columns: 43% 57%; min-height: 245px; transition: .2s; }
+    .route-card:hover { box-shadow: var(--shadow); border-color: var(--brand); transform: translateY(-3px); }
+    .route-image { min-height: 245px; overflow: hidden; }
+    .route-image img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s; }
+    .route-card:hover .route-image img { transform: scale(1.04); }
+    .route-body { padding: 25px 25px 22px; display: flex; flex-direction: column; align-items: flex-start; }
+    .tag { display: inline-block; font-size: 10px; letter-spacing: 1.2px; text-transform: uppercase; font-weight: 800; color: var(--brand); background: var(--brand-soft); border-radius: 30px; padding: 6px 10px; }
+    .route-body h3 { font-size: 20px; line-height: 1.25; margin: 13px 0 9px; color: var(--ink); }
+    .route-body p { font-size: 14px; color: var(--muted); margin: 0 0 17px; flex: 1; }
+    .text-link { font-size: 13px; font-weight: 800; color: var(--brand); border-bottom: 1px solid var(--brand-soft); padding-bottom: 3px; margin-top: auto; text-decoration: none; }
+    .text-link:hover { border-bottom-color: var(--brand); }
+    .coming { font-size: 12px; color: #8a7657; font-weight: 750; margin-top: auto; }
+
+    /* 自动化文章列表 */
+    .automated-section { padding: 65px 0 74px; background: #fff; border-top: 1px solid var(--line); }
+    .articles-empty { grid-column: 1 / -1; color: var(--muted); font-size: 15px; padding: 25px 0; margin: 0; }
+
+    .planning { padding: 76px 0; }
+    .planning-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
+    .planning-photo { height: 410px; border-radius: 12px; overflow: hidden; box-shadow: var(--shadow); }
+    .planning-photo img { width: 100%; height: 100%; object-fit: cover; }
+    .planning-copy p { color: var(--muted); font-size: 16px; line-height: 1.7; }
+    .check-list { list-style: none; padding: 0; margin: 23px 0; }
+    .check-list li { position: relative; padding: 0 0 13px 28px; color: var(--muted); font-size: 15px; line-height: 1.6; }
+    .check-list li:before { content: "✓"; position: absolute; left: 0; top: 0; color: var(--brand); font-weight: 900; }
+    .link-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 25px; }
+    .pill-link { border: 1px solid var(--line); border-radius: 30px; padding: 9px 15px; font-size: 13px; font-weight: 700; color: var(--brand); background: #fff; transition: .2s; text-decoration: none; }
+    .pill-link:hover { border-color: var(--brand); background: var(--brand-soft); }
+
+    .banner { background: var(--dark); color: #fff; border-radius: 14px; padding: 45px; display: flex; justify-content: space-between; align-items: center; gap: 30px; margin-bottom: 60px; }
+    .banner h2 { color: #fff; margin: 0 0 10px; font-size: 30px; }
+    .banner p { color: rgba(255,255,255,.85); margin: 0; max-width: 650px; }
+    .banner .btn { white-space: nowrap; }
+
+    @media(max-width:900px){
+      .duration-grid { grid-template-columns: repeat(2,1fr); }
+      .route-grid { grid-template-columns: 1fr; }
+      .planning-grid { gap: 30px; }
+      .route-card { grid-template-columns: 38% 62%; }
+    }
+
+    @media(max-width:680px){
+      .duration-grid { gap: 10px; }
+      .duration-card { padding: 17px; }
+      .route-card { grid-template-columns: 1fr; }
+      .route-image { height: 200px; min-height: 200px; }
+      .section-head { display: block; }
+      .section-head p { margin-top: 10px; }
+      .planning-grid { grid-template-columns: 1fr; }
+      .planning-photo { height: 280px; order: 2; }
+      .banner { display: block; text-align: center; padding: 30px; }
+      .banner .btn { margin-top: 20px; }
+    }
+  </style>
+</head>
+<body>
+<script src="/nav.js"></script>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-content">
+        <p class="eyebrow">Plan a journey that fits your time</p>
+        <h1>Sichuan Itineraries & Route Guides</h1>
+        <p>From a few days exploring Chengdu to a longer journey through Sichuan’s mountain regions, find practical route ideas to help you make the most of your time.</p>
+        <div style="display:flex; gap:10px; flex-wrap:wrap;">
+          <a class="btn btn-primary" href="#route-ideas">Explore Route Ideas</a>
+          <a class="btn btn-alt" href="/tours/index.html">Compare Sichuan Tours</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trip Length -->
+    <section class="container intro">
+      <p class="eyebrow">Choose your trip length</p>
+      <h2>How Much Time Do You Have in Sichuan?</h2>
+      <p class="intro-copy">Sichuan is a large province, and its major attractions are spread across different regions. Start by choosing a realistic trip length, then focus on one or two connected areas rather than trying to cover every highlight in a single journey.</p>
+
+      <div class="duration-grid">
+        <a class="duration-card" href="/destinations/chengdu/index.html">
+          <span class="days">2–3 Days</span>
+          <h3>Chengdu & Nearby</h3>
+          <p>Explore the city, pandas, local food and one nearby cultural attraction.</p>
+        </a>
+        <a class="duration-card" href="/tours/5-day-chengdu-unesco-tour/index.html">
+          <span class="days">4–5 Days</span>
+          <h3>Chengdu & Heritage</h3>
+          <p>Build a focused trip around Chengdu and selected UNESCO or cultural sites.</p>
+        </a>
+        <a class="duration-card" href="/tours/5-day-jiuzhaigou-huanglong-tour/index.html">
+          <span class="days">5–7 Days</span>
+          <h3>Northern Sichuan</h3>
+          <p>Allow time for the journey to Jiuzhaigou and Huanglong, not just sightseeing.</p>
+        </a>
+        <a class="duration-card" href="/tours/western-sichuan-loop/index.html">
+          <span class="days">8–10+ Days</span>
+          <h3>Western Sichuan</h3>
+          <p>Plan a slower mountain road journey with extra time for altitude and road conditions.</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- Route Ideas -->
+    <section class="feature-section" id="route-ideas">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Browse route inspiration</p>
+            <h2>Explore Sichuan by Travel Style</h2>
+          </div>
+          <p>Use these route themes as a starting point. The best sequence depends on your dates, transport, preferred pace and the regions you most want to visit.</p>
+        </div>
+
+        <div class="route-grid">
+          <article class="route-card">
+            <div class="route-image"><img src="/images/hero-chengdu.jpg" alt="Traditional Chinese city architecture and streets" loading="lazy"></div>
+            <div class="route-body">
+              <span class="tag">City & Culture</span>
+              <h3>Chengdu and Nearby Heritage</h3>
+              <p>Combine Chengdu’s panda experience and local culture with selected nearby heritage attractions. A good option for a shorter first visit.</p>
+              <a class="text-link" href="/tours/5-day-chengdu-unesco-tour/index.html">Explore the 5-day route →</a>
+            </div>
+          </article>
+
+          <article class="route-card">
+            <div class="route-image"><img src="/images/jiuzhaigou.jpg" alt="Mountain lake and forest landscape" loading="lazy"></div>
+            <div class="route-body">
+              <span class="tag">Nature & Scenic Areas</span>
+              <h3>Jiuzhaigou and Huanglong</h3>
+              <p>Focus on northern Sichuan’s lakes, waterfalls and travertine landscapes. Keep transfer time and the higher elevation at Huanglong in mind.</p>
+              <a class="text-link" href="/tours/5-day-jiuzhaigou-huanglong-tour/index.html">Explore the 5-day route →</a>
+            </div>
+          </article>
+
+          <article class="route-card">
+            <div class="route-image"><img src="/images/sichuan-road.jpg" alt="High mountain peaks in a dramatic alpine landscape" loading="lazy"></div>
+            <div class="route-body">
+              <span class="tag">Independent Road Trip</span>
+              <h3>7-Day Western Sichuan Itinerary</h3>
+              <p>A planned article for travelers comparing a self-drive or private-car route through Western Sichuan, including daily distances and overnight stops.</p>
+              <span class="coming">Detailed guide coming soon</span>
+            </div>
+          </article>
+
+          <article class="route-card">
+            <div class="route-image"><img src="/images/daocheng.jpg" alt="Snow-covered mountain under a clear sky" loading="lazy"></div>
+            <div class="route-body">
+              <span class="tag">Longer Mountain Journey</span>
+              <h3>9–10 Day Western Sichuan Loop</h3>
+              <p>Allow more time for highland scenery, longer road transfers, flexible stops and gradual adjustment to changing elevations.</p>
+              <a class="text-link" href="/tours/western-sichuan-loop/index.html">View the Western Sichuan loop →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 自动化文章列表：Itineraries -->
+    <section class="automated-section" id="itinerary-articles">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Sichuan itinerary articles</p>
+            <h2>More Sichuan Itinerary Guides</h2>
+          </div>
+          <p>Explore detailed travel plans, daily routes and practical itineraries for Chengdu, Jiuzhaigou and Western Sichuan.</p>
+        </div>
+
+        <div class="grid3" id="category-articles-container">
+<a class="article" href="/travel-articles/itineraries/choose-first-sichuan-travel-route/" data-category="itineraries" data-date="2026-11-28" aria-label="Read How to Choose the Right Travel Route for Your First Sichuan Holiday"><div class="artcopy"><p class="meta">Itineraries · November 28, 2026</p><h3>How to Choose the Right Travel Route for Your First Sichuan Holiday</h3><p>Choose a realistic first Sichuan route by trip length, region, interests and transport, with sample itineraries from four to fourteen days.</p><span class="read-more">Read Article →</span></div></a>
+<a class="article" href="/travel-articles/itineraries/6-days-in-sichuan-itinerary/" data-category="itineraries" data-date="2026-11-25" aria-label="Read 6 Days in Sichuan: How to Combine Cities, Mountains and Heritage Sites"><div class="artcopy"><p class="meta">Itineraries · November 25, 2026</p><h3>6 Days in Sichuan: How to Combine Cities, Mountains and Heritage Sites</h3><p>Plan a balanced six-day Sichuan trip connecting Chengdu, Sanxingdui, Dujiangyan, Mount Qingcheng, Leshan and Mount Emei.</p><span class="read-more">Read Article →</span></div></a>
+<a class="article" href="/travel-articles/itineraries/4-days-in-sichuan/" data-category="itineraries" data-date="2026-11-12" aria-label="Read 4 Days in Sichuan: A Balanced Itinerary for Culture, Nature and Food"><div class="artcopy"><p class="meta">Itineraries · November 12, 2026</p><h3>4 Days in Sichuan: A Balanced Itinerary for Culture, Nature and Food</h3><p>Plan 4 days in Sichuan with a balanced Chengdu itinerary, giant pandas, historic sites, local food and day trips to Leshan and Dujiangyan.</p><span class="read-more">Read Article →</span></div></a>
+<a class="article" href="/travel-articles/itineraries/how-to-spend-3-days-in-sichuan/" data-category="itineraries" data-date="2026-11-11" aria-label="Read How to Spend 3 Days in Sichuan: Best Destinations and Daily Routes"><div class="artcopy"><p class="meta">Itineraries · November 11, 2026</p><h3>How to Spend 3 Days in Sichuan: Best Destinations and Daily Routes</h3><p>Plan 3 days in Sichuan with a practical Chengdu-based itinerary, daily routes, panda visits and day-trip options to Leshan, Dujiangyan and Mount Qingcheng.</p><span class="read-more">Read Article →</span></div></a>
+</div>
+<p class="category-view-all" data-generated-view-all><a class="btn btn-outline-dark" href="/travel-articles/itineraries/all/">View all 4 Itineraries articles →</a></p>
+
+      </div>
+    </section>
+
+    <!-- Planning -->
+    <section class="planning">
+      <div class="container planning-grid">
+        <div class="planning-copy">
+          <p class="eyebrow">Plan with realistic expectations</p>
+          <h2>A Good Sichuan Route Is More Than a List of Attractions</h2>
+          <p>Distances on a map do not always reflect actual travel time. Mountain roads, seasonal weather, scenic-area transfers and changes in elevation can all affect how much you can comfortably fit into one day.</p>
+          <ul class="check-list">
+            <li>Group destinations by region to reduce unnecessary backtracking.</li>
+            <li>Count long-distance transfers as travel days, not full sightseeing days.</li>
+            <li>Check seasonal access, weather and attraction operating information before departure.</li>
+            <li>Allow a sensible pace for high-altitude destinations and overnight stops.</li>
+          </ul>
+          <div class="link-row">
+            <a class="pill-link" href="/transportation/index.html">Sichuan Transportation</a>
+            <a class="pill-link" href="/best-time-to-visit-sichuan/index.html">Best Time to Visit</a>
+            <a class="pill-link" href="/travel-tips/sichuan-altitude-guide/index.html">Altitude Guide</a>
+          </div>
+        </div>
+        <div class="planning-photo">
+          <img src="/images/hero.jpg" alt="Mountain landscape with a winding alpine lake" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="container">
+      <div class="banner">
+        <div>
+          <h2>Looking for a Route That Fits Your Trip?</h2>
+          <p>Compare suggested Sichuan tours or use them as a starting point for planning around your dates, interests and preferred travel pace.</p>
+        </div>
+        <a class="btn btn-primary" href="/tours/index.html">Browse Sichuan Tours</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- 全站统一页脚 (防样式污染版) -->
+  <footer class="site-footer"><div class="container"><div class="footer-grid">
+    <div><a class="footer-brand" href="/index.html">Sichuan<span>Journey</span></a><p>An independent travel guide to Sichuan, helping international visitors compare attractions, routes, food and practical travel information.</p></div>
+    <div><h2>Explore</h2><ul><li><a href="/attractions/index.html">All Attractions</a></li><li><a href="/tours/index.html">Sichuan Tours</a></li><li><a href="/destinations/chengdu/index.html">Chengdu Guide</a></li><li><a href="/attractions/western-sichuan/index.html">Western Sichuan</a></li></ul></div>
+    <div><h2>Plan</h2><ul><li><a href="/sichuan-facts/index.html">Travel Facts</a></li><li><a href="/transportation/index.html">Transportation</a></li><li><a href="/best-time-to-visit-sichuan/index.html">Best Time to Visit</a></li><li><a href="/travel-tips/sichuan-altitude-guide/index.html">Altitude Guide</a></li></ul></div>
+    <div><h2>More</h2><ul><li><a href="/dining/index.html">Food Guide</a></li><li><a href="/travel-tips/index.html">Travel Tips</a></li><li><a href="/tours/index.html">Request a Quote</a></li><li><a href="/contact/index.html">Contact Us</a></li></ul></div>
+    <div><h2>Article Topics</h2><ul><li><a href="/travel-articles/index.html">All Travel Articles</a></li><li><a href="/travel-articles/itineraries/index.html">Itineraries</a></li><li><a href="/travel-articles/seasonal-travel/index.html">Seasonal Travel</a></li><li><a href="/travel-articles/travel-planning/index.html">Travel Planning</a></li><li><a href="/travel-articles/culture-history/index.html">Culture & History</a></li><li><a href="/travel-articles/food-culture/index.html">Food & Local Life</a></li></ul></div>
+  </div><div class="footer-bottom"><span>© 2026 Sichuan Journey. All rights reserved.</span><span>Travel conditions, ticket rules and opening hours can change. Check official sources before departure.</span><span><a href="/editorial-policy/index.html">Editorial Policy</a><a href="/privacy-policy/index.html">Privacy Policy</a><a href="/terms/index.html">Terms of Service</a></span></div></div></footer>
+  <script src="/app.js"></script>
+</body>
+</html>

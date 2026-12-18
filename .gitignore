@@ -22,3 +22,11 @@ pnpm-debug.log*
 
 # jetbrains setting folder
 .idea/
+
+# Local migration reference and backups
+migration-source/
+migration-backup/
+public/sitemap.xml.backup-*
+
+# Local editor settings
+.vscode/

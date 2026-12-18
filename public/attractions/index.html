@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sichuan Attractions: Pandas, Mountains, Buddha & Ancient Sites</title>
+  <meta name="description" content="Browse top Sichuan attractions by region: Chengdu pandas, Jiuzhaigou, Huanglong, Leshan, Mount Emei, Sanxingdui, and Western Sichuan.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://sichuanjourney.com/attractions/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sichuan Attractions: Pandas, Mountains, Buddha & Ancient Sites">
+  <meta property="og:description" content="Browse top Sichuan attractions by region: Chengdu pandas, Jiuzhaigou, Huanglong, Leshan, Mount Emei, Sanxingdui, and Western Sichuan.">
+  <meta property="og:url" content="https://sichuanjourney.com/attractions/">
+  <meta property="og:image" content="https://sichuanjourney.com/images/og-default.jpg">
+
+  <link rel="stylesheet" href="/style.css">
+
+  <style>
+    :root { --green: var(--dark); }
+    .hero { background: linear-gradient(90deg, rgba(23,33,43,.9), rgba(23,33,43,.6) 55%, rgba(23,33,43,.2)), url("/images/hero.jpg") center/cover; }
+    .hero .kicker { color: var(--brand-soft); }
+
+    .intro-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 18px; margin-top: 35px; text-align: left; }
+    .intro-item { padding: 21px 22px; border: 1px solid var(--line); border-radius: 6px; background: #fff; }
+    .intro-item strong { display: block; color: var(--brand); font-size: 16px; margin-bottom: 5px; }
+    .intro-item span { font-size: 13px; color: var(--muted); }
+
+    .jump { background: var(--cream); padding: 27px 0; }
+    .jump-inner { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .jump-label { font-weight: 800; font-size: 14px; }
+    .jump-links { display: flex; flex-wrap: wrap; gap: 9px; }
+    .jump-links a { border: 1px solid #d9d8d1; background: #fff; padding: 7px 12px; border-radius: 30px; font-size: 12px; font-weight: 700; color: #46534c; transition: .2s; }
+    .jump-links a:hover { background: var(--brand); color: #fff; border-color: var(--brand); }
+
+    .region { padding: 75px 0; }
+    .region.alt { background: #f8f7f3; }
+    .region-head { display: grid; grid-template-columns: 1fr 1.1fr; gap: 35px; align-items: end; margin-bottom: 30px; }
+    .region-head h2 { font-size: clamp(29px,4vw,39px); line-height: 1.18; letter-spacing: -.8px; margin: 0; }
+    .region-head p { color: var(--muted); margin: 0; }
+
+    .place { background: #fff; border: 1px solid var(--line); border-radius: 7px; overflow: hidden; display: flex; flex-direction: column; min-width: 0; }
+
+    /* 强制图片统一高度并裁剪 */
+    .place-img { height: 210px; background: #dce3df; }
+    .place-img img { width: 100%; height: 100%; object-fit: cover; }
+
+    .place-content { padding: 21px 21px 23px; display: flex; flex-direction: column; flex: 1; }
+    .place .type { font-size: 10px; letter-spacing: 1.1px; text-transform: uppercase; color: var(--brand); font-weight: 850; margin-bottom: 7px; }
+
+    /* 强制标题占据至少两行高度，解决不对齐问题 */
+    .place h3 { font-size: 21px; line-height: 1.25; margin: 0 0 10px; min-height: 2.5em; }
+
+    .place p { font-size: 14px; color: var(--muted); margin: 0 0 14px; }
+    .details { padding: 12px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); margin: 0 0 17px; font-size: 12px; color: #59645e; }
+    .details b { color: #303c35; }
+
+    /* 强制底部链接贴底 */
+    .place-link { color: var(--brand); font-size: 13px; font-weight: 850; margin-top: auto; padding-top: 10px; display: block; }
+    .place-link span { font-size: 17px; padding-left: 4px; }
+
+    .region-note { margin-top: 25px; padding: 18px 21px; border-left: 3px solid var(--brand); background: var(--cream); color: #59645e; font-size: 14px; }
+
+    .planning-card { background: var(--dark); color: #fff; border-radius: 7px; padding: 30px; display: flex; flex-direction: column; justify-content: center; position: relative; overflow: hidden; }
+    .planning-card::before { content: ""; position: absolute; right: -20px; bottom: -20px; width: 150px; height: 150px; background: rgba(255,255,255,.05); border-radius: 50%; }
+    .planning-card h3 { color: #fff; font-size: 22px; margin: 0 0 12px; position: relative; z-index: 1; }
+    .planning-card p { color: rgba(255,255,255,.85); font-size: 14px; margin: 0 0 24px; position: relative; z-index: 1; line-height: 1.6; }
+    .planning-card .btn-outline { display: inline-block; border: 1px solid rgba(255,255,255,.4); color: #fff; padding: 10px 18px; border-radius: 4px; font-size: 13px; font-weight: 700; align-self: flex-start; position: relative; z-index: 1; transition: .2s; }
+    .planning-card .btn-outline:hover { background: #fff; color: var(--dark); }
+
+    .compare { padding: 75px 0; }
+    .table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 6px; }
+    .compare table { width: 100%; border-collapse: collapse; min-width: 680px; font-size: 14px; }
+    .compare th, .compare td { text-align: left; padding: 15px 17px; border-bottom: 1px solid var(--line); }
+    .compare th { background: var(--cream); font-size: 12px; text-transform: uppercase; letter-spacing: .6px; color: #4b574f; }
+    .compare td:first-child { font-weight: 750; }
+
+    .route { background: var(--dark); color: #fff; padding: 70px 0; }
+    .route h2 { font-size: clamp(30px,4vw,40px); margin: 0 0 12px; color: #fff; }
+    .route p { color: rgba(255,255,255,.8); max-width: 760px; margin: 0 0 25px; }
+    .route-links { display: flex; flex-wrap: wrap; gap: 12px; }
+    .route-links a { border: 1px solid rgba(255,255,255,.5); padding: 11px 15px; border-radius: 4px; font-size: 13px; font-weight: 750; }
+    .route-links a:hover { background: #fff; color: var(--dark); }
+
+    .faq { padding: 72px 0; }
+    .faq-list { max-width: 850px; margin-top: 25px; }
+    .faq-item { padding: 19px 0; border-bottom: 1px solid var(--line); }
+    .faq-item h3 { font-size: 17px; margin: 0 0 7px; }
+    .faq-item p { margin: 0; color: var(--muted); font-size: 14px; }
+
+    @media(max-width:850px){ .intro-grid, .attraction-grid { grid-template-columns: repeat(2,1fr); } .region-head { grid-template-columns: 1fr; gap: 12px; } .jump-inner { align-items: flex-start; flex-direction: column; } }
+    @media(max-width:650px){ .intro-grid, .attraction-grid { grid-template-columns: 1fr; } .place-img { height: 225px; } .compare, .faq { padding: 55px 0; } }
+  </style>
+</head>
+<body>
+  <script src="/nav.js"></script>
+
+  <main>
+    <section class="hero" style="min-height: 460px; display: flex; align-items: center;">
+      <div class="container" style="max-width: 760px; padding: 85px 0;">
+        <p class="eyebrow">Explore Sichuan by region</p>
+        <h1 style="font-size: clamp(42px,6vw,66px); line-height: 1.08; letter-spacing: -1.8px; margin: 0 0 20px; color: #fff;">Sichuan Attractions:<br>Where Should You Go?</h1>
+        <p style="max-width: 700px; color: rgba(255,255,255,.9); font-size: 18px; margin: 0 0 27px;">From the famous lakes of northern Sichuan to Chengdu's pandas, ancient heritage sites and the high mountains of the west, discover which places fit your interests and how to plan them into a realistic route.</p>
+        <a class="btn btn-primary" href="#regions">Explore Attractions by Region</a>
+      </div>
+    </section>
+
+    <section class="section container" style="text-align: center;">
+      <p class="eyebrow">A practical destination guide</p>
+      <h2 style="font-size: clamp(29px,4vw,40px); line-height: 1.2; letter-spacing: -.8px; margin: 0 0 15px;">More Than a List of Famous Places</h2>
+      <p style="max-width: 850px; margin: 0 auto; color: var(--muted); font-size: 17px;">Sichuan is a large and varied province. Its headline attractions are spread across different regions, and the best itinerary depends on how many days you have, your interests and how much time you can allow for road travel.</p>
+      <div class="intro-grid">
+        <div class="intro-item"><strong>Natural landscapes</strong><span>Alpine lakes, waterfalls, mountain valleys and highland scenery.</span></div>
+        <div class="intro-item"><strong>Culture and history</strong><span>Ancient engineering, Buddhist heritage and the ancient Shu civilization.</span></div>
+        <div class="intro-item"><strong>Wildlife experiences</strong><span>Giant panda conservation and opportunities to learn about China's best-known native animal.</span></div>
+      </div>
+    </section>
+
+    <section class="jump" id="regions">
+      <div class="container jump-inner">
+        <span class="jump-label">Jump to a sightseeing region</span>
+        <div class="jump-links">
+          <a href="#north-sichuan">Northern Sichuan</a>
+          <a href="#chengdu-area">Chengdu & Nearby</a>
+          <a href="#western-sichuan">Western Sichuan</a>
+          <a href="#comparison">Compare destinations</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="region" id="north-sichuan">
+      <div class="container">
+        <div class="region-head">
+          <div>
+            <p class="eyebrow">Lakes, waterfalls and mountain scenery</p>
+            <h2>Northern Sichuan: Jiuzhaigou & Huanglong</h2>
+          </div>
+          <p>This area is known for colorful alpine lakes, waterfalls and dramatic highland scenery. Jiuzhaigou and Huanglong are often considered together, but they are separate scenic areas and each deserves its own planning time.</p>
+        </div>
+        <div class="attraction-grid">
+          <article class="place">
+            <div class="place-img"><img src="/images/jiuzhaigou.jpg" alt="Clear alpine lake surrounded by forest and mountains" loading="lazy"></div>
+            <div class="place-content">
+              <span class="type">National park · Nature</span>
+              <h3>Jiuzhaigou Valley</h3>
+              <p>Known for clear blue and green lakes, waterfalls and forested valleys. A visit involves moving between scenic areas, so route order and shuttle-bus planning matter.</p>
+              <div class="details"><b>Best for:</b> Lakes, waterfalls and full-day nature sightseeing</div>
+              <a class="place-link" href="/attractions/jiuzhaigou-valley/index.html">Read the Jiuzhaigou guide <span>→</span></a>
+            </div>
+          </article>
+          <article class="place">
+            <div class="place-img"><img src="/images/huanglong.jpg" alt="Mountain lake landscape surrounded by wooded slopes" loading="lazy"></div>
+            <div class="place-content">
+              <span class="type">Scenic area · Nature</span>
+              <h3>Huanglong</h3>
+              <p>Famous for its terraced travertine pools and mountain setting. Visitors should consider the walking distance, cable-car options and high elevation when planning.</p>
+              <div class="details"><b>Best for:</b> Colorful pools, mountain views and geological scenery</div>
+              <a class="place-link" href="/attractions/huanglong/index.html">Read the Huanglong guide <span>→</span></a>
+            </div>
+          </article>
+          <div class="planning-card">
+            <h3>Need help planning Northern Sichuan?</h3>
+            <p>Combining Jiuzhaigou and Huanglong requires careful timing for flights or long bus rides. We can help you arrange transfers and ensure you don't rush these stunning parks.</p>
+            <a class="btn-outline" href="/tours/index.html">Request a Custom Route</a>
+          </div>
+        </div>
+        <div class="region-note"><strong>Planning note:</strong> Jiuzhaigou and Huanglong can be combined in one northern Sichuan itinerary, but avoid treating them as a quick stop between long transfers.</div>
+      </div>
+    </section>
+
+    <section class="region alt" id="chengdu-area">
+      <div class="container">
+        <div class="region-head">
+          <div>
+            <p class="eyebrow">Wildlife, archaeology and heritage</p>
+            <h2>Chengdu & Nearby Attractions</h2>
+          </div>
+          <p>Chengdu is a practical starting point for many Sichuan trips. Several important attractions can be visited as day trips or short extensions from the city.</p>
+        </div>
+        <div class="attraction-grid">
+          <article class="place"><div class="place-img"><img src="/images/panda.jpg" alt="Giant panda among green bamboo" loading="lazy"></div><div class="place-content"><span class="type">Wildlife · Chengdu</span><h3>Chengdu Panda Base</h3><p>One of the best-known places to see giant pandas in Sichuan. Plan an early visit and check current opening arrangements.</p><div class="details"><b>Best for:</b> Families, wildlife lovers and first-time visitors</div><a class="place-link" href="/attractions/chengdu-panda-base/index.html">Read the Panda Base guide <span>→</span></a></div></article>
+          <article class="place"><div class="place-img"><img src="/images/sanxingdui.jpg" alt="Museum-style display of historic cultural artifacts" loading="lazy"></div><div class="place-content"><span class="type">Archaeology · History</span><h3>Sanxingdui Museum</h3><p>Explore artifacts associated with the ancient Shu civilization, including distinctive bronze objects and masks.</p><div class="details"><b>Best for:</b> History, archaeology and cultural learning</div><a class="place-link" href="/attractions/sanxingdui-museum/index.html">Read the Sanxingdui guide <span>→</span></a></div></article>
+
+          <article class="place"><div class="place-img"><img src="/images/leshan.jpg" alt="Large historic stone monument beside a river landscape" loading="lazy"></div><div class="place-content"><span class="type">UNESCO heritage · Leshan</span><h3>Leshan Giant Buddha</h3><p>This monumental cliff-carved Buddha can be experienced from different viewpoints. Decide whether a walking visit, a river boat view or a combination best suits your schedule.</p><div class="details"><b>Best for:</b> Buddhist heritage and iconic architecture</div><a class="place-link" href="/attractions/leshan-giant-buddha/index.html">Read the Leshan guide <span>→</span></a></div></article>
+
+          <article class="place"><div class="place-img"><img src="/images/dujiangyan.jpg" alt="Traditional Chinese heritage architecture in a green setting" loading="lazy"></div><div class="place-content"><span class="type">Engineering & Taoist heritage</span><h3>Dujiangyan & Mount Qingcheng</h3><p>Pair the historic Dujiangyan irrigation system with the forested religious and cultural landscape of Qingcheng Mountain for a varied day outside Chengdu.</p><div class="details"><b>Best for:</b> Ancient engineering, culture and gentle nature walks</div><a class="place-link" href="/attractions/dujiangyan-qingcheng/index.html">Read the Dujiangyan & Qingcheng guide <span>→</span></a></div></article>
+          <article class="place"><div class="place-img"><img src="/images/emei.jpg" alt="Mountain summit and forested slopes" loading="lazy"></div><div class="place-content"><span class="type">Buddhist mountain · Emei</span><h3>Mount Emei</h3><p>A celebrated Buddhist mountain with temples, forest paths and the high-altitude Golden Summit area. Your route depends on available time, transport choices and weather.</p><div class="details"><b>Best for:</b> Buddhist culture, mountain scenery and hiking</div><a class="place-link" href="/attractions/mount-emei/index.html">Read the Mount Emei guide <span>→</span></a></div></article>
+
+          <div class="planning-card">
+            <h3>Maximize your time in Chengdu</h3>
+            <p>With so many incredible sights nearby, getting the logistics right is key. Let us help you build a custom itinerary that covers pandas, history, and nature smoothly.</p>
+            <a class="btn-outline" href="/contact/index.html">Plan Your Chengdu Trip</a>
+          </div>
+
+        </div>
+        <div class="region-note"><strong>Planning note:</strong> Panda Base, Sanxingdui and Dujiangyan are closer to Chengdu than the major western and northern scenic areas.</div>
+      </div>
+    </section>
+
+    <section class="region" id="western-sichuan">
+      <div class="container">
+        <div class="region-head">
+          <div>
+            <p class="eyebrow">High plateaus and mountain landscapes</p>
+            <h2>Western Sichuan: Mountains & Alpine Valleys</h2>
+          </div>
+          <p>Western Sichuan offers some of the province's most dramatic mountain scenery. These destinations require more careful planning because of longer road journeys, changing weather and high elevations.</p>
+        </div>
+        <div class="attraction-grid">
+          <article class="place"><div class="place-img"><img src="/images/daocheng.jpg" alt="Snow-covered mountain peaks above an alpine valley" loading="lazy"></div><div class="place-content"><span class="type">High-altitude nature · Daocheng</span><h3>Daocheng Yading</h3><p>Known for sacred snow peaks, alpine lakes and expansive highland landscapes. Choose hiking routes according to fitness, acclimatization and the time available.</p><div class="details"><b>Best for:</b> Serious nature lovers and multi-day mountain trips</div><a class="place-link" href="/attractions/daocheng-yading/index.html">Read the Daocheng Yading guide <span>→</span></a></div></article>
+          <article class="place"><div class="place-img"><img src="/images/siguniang.jpg" alt="Snow-capped mountain range and alpine landscape" loading="lazy"></div><div class="place-content"><span class="type">Mountain valleys · Siguniang</span><h3>Mount Siguniang</h3><p>The Four Sisters Mountains region is known for its peaks and valleys. Different valleys offer different levels of walking effort, scenery and access.</p><div class="details"><b>Best for:</b> Mountain views, valley walks and outdoor travel</div><a class="place-link" href="/attractions/mount-siguniang/index.html">Read the Mount Siguniang guide <span>→</span></a></div></article>
+          <article class="place"><div class="place-img"><img src="/images/hero.jpg" alt="Wide mountain landscape with a winding road" loading="lazy"></div><div class="place-content"><span class="type">Regional overview · West Sichuan</span><h3>Western Sichuan</h3><p>Use the regional guide to understand the main routes, landscapes, travel seasons and how destinations fit together before choosing a specific mountain itinerary.</p><div class="details"><b>Best for:</b> Route planning across multiple western destinations</div><a class="place-link" href="/attractions/western-sichuan/index.html">Read the Western Sichuan guide <span>→</span></a></div></article>
+        </div>
+        <div class="region-note"><strong>Planning note:</strong> Do not underestimate distances or altitude in Western Sichuan. Build in time for gradual acclimatization and road conditions.</div>
+      </div>
+    </section>
+
+    <section class="compare" id="comparison">
+      <div class="container">
+        <p class="eyebrow">Choose what suits your trip</p>
+        <h2 style="font-size:clamp(29px,4vw,40px); margin-bottom: 15px;">Compare Sichuan Attractions</h2>
+        <p style="max-width:760px; color:var(--muted); margin-bottom: 25px;">This overview helps you shortlist destinations by the kind of experience they offer.</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Destination</th><th>Main experience</th><th>Typical planning focus</th><th>Area</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Chengdu Panda Base</td><td>Giant pandas</td><td>Early arrival and visitor schedule</td><td>Chengdu</td></tr>
+              <tr><td>Jiuzhaigou Valley</td><td>Lakes and waterfalls</td><td>Full-day park route</td><td>Northern Sichuan</td></tr>
+              <tr><td>Huanglong</td><td>Travertine pools</td><td>Walking, cable car and altitude</td><td>Northern Sichuan</td></tr>
+              <tr><td>Sanxingdui Museum</td><td>Ancient Shu archaeology</td><td>Exhibition time and transport</td><td>Near Chengdu</td></tr>
+              <tr><td>Leshan Giant Buddha</td><td>Buddhist heritage</td><td>Boat view or walking route</td><td>South of Chengdu</td></tr>
+              <tr><td>Mount Emei</td><td>Temples and mountain scenery</td><td>Summit access and weather</td><td>South of Chengdu</td></tr>
+              <tr><td>Dujiangyan & Qingcheng</td><td>Engineering and Taoist heritage</td><td>Combining two sites in one day</td><td>Near Chengdu</td></tr>
+              <tr><td>Daocheng Yading</td><td>High mountain scenery</td><td>Altitude and hiking preparation</td><td>Western Sichuan</td></tr>
+              <tr><td>Mount Siguniang</td><td>Mountain valleys</td><td>Valley choice and road access</td><td>Western Sichuan</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="route">
+      <div class="container">
+        <p class="eyebrow" style="color:#e7b39a">Turn your shortlist into a route</p>
+        <h2>Plan Sichuan by Travel Time, Not Just by Distance</h2>
+        <p>Attractions that look close on a map may still involve slow mountain roads or long transfers. Start with the region you most want to visit, then build the rest of your itinerary around realistic travel days.</p>
+        <div class="route-links">
+          <a href="/tours/index.html">Explore Sichuan Tours</a>
+          <a href="/transportation/index.html">Understand Transportation</a>
+          <a href="/best-time-to-visit-sichuan/index.html">Choose the Best Travel Season</a>
+          <a href="/travel-tips/sichuan-altitude-guide/index.html">Read the Altitude Guide</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq">
+      <div class="container">
+        <p class="eyebrow">Before you go</p>
+        <h2 style="font-size:clamp(29px,4vw,40px); margin-bottom: 15px;">Sichuan Attractions: FAQs</h2>
+        <div class="faq-list">
+          <div class="faq-item"><h3>What are the must-see attractions in Sichuan?</h3><p>Popular choices include Chengdu Panda Base, Jiuzhaigou Valley, Huanglong, Sanxingdui Museum, Leshan Giant Buddha, Mount Emei, Dujiangyan and Qingcheng Mountain, Daocheng Yading and Mount Siguniang.</p></div>
+          <div class="faq-item"><h3>Can I visit Jiuzhaigou and Huanglong on the same trip?</h3><p>Yes. They are often combined in a northern Sichuan itinerary, but they are separate scenic areas. Allow enough time for both visits and the transfer between them.</p></div>
+          <div class="faq-item"><h3>Which Sichuan attractions are easiest to visit from Chengdu?</h3><p>Chengdu Panda Base, Sanxingdui and Dujiangyan are practical options from Chengdu. Leshan and Mount Emei can also be planned as a southbound extension.</p></div>
+          <div class="faq-item"><h3>Do I need to prepare for high altitude in Sichuan?</h3><p>Some destinations, especially in Western Sichuan and around Huanglong, involve high elevations. Check the altitude and route profile of each destination.</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 全站统一页脚 -->
+  <footer class="site-footer"><div class="container"><div class="footer-grid">
+    <div><a class="footer-brand" href="/index.html">Sichuan<span>Journey</span></a><p>An independent travel guide to Sichuan, helping international visitors compare attractions, routes, food and practical travel information.</p></div>
+    <div><h2>Explore</h2><ul><li><a href="/attractions/index.html">All Attractions</a></li><li><a href="/tours/index.html">Sichuan Tours</a></li><li><a href="/destinations/chengdu/index.html">Chengdu Guide</a></li><li><a href="/attractions/western-sichuan/index.html">Western Sichuan</a></li></ul></div>
+    <div><h2>Plan</h2><ul><li><a href="/sichuan-facts/index.html">Travel Facts</a></li><li><a href="/transportation/index.html">Transportation</a></li><li><a href="/best-time-to-visit-sichuan/index.html">Best Time to Visit</a></li><li><a href="/travel-tips/sichuan-altitude-guide/index.html">Altitude Guide</a></li></ul></div>
+    <div><h2>More</h2><ul><li><a href="/dining/index.html">Food Guide</a></li><li><a href="/travel-tips/index.html">Travel Tips</a></li><li><a href="/tours/index.html">Request a Quote</a></li><li><a href="/contact/index.html">Contact Us</a></li></ul></div>
+    <div><h2>Article Topics</h2><ul><li><a href="/travel-articles/index.html">All Travel Articles</a></li><li><a href="/travel-articles/itineraries/index.html">Itineraries</a></li><li><a href="/travel-articles/seasonal-travel/index.html">Seasonal Travel</a></li><li><a href="/travel-articles/travel-planning/index.html">Travel Planning</a></li><li><a href="/travel-articles/culture-history/index.html">Culture & History</a></li><li><a href="/travel-articles/food-culture/index.html">Food & Local Life</a></li></ul></div>
+  </div><div class="footer-bottom"><span>© 2026 Sichuan Journey. All rights reserved.</span><span>Travel conditions, ticket rules and opening hours can change. Check official sources before departure.</span><span><a href="/editorial-policy/index.html">Editorial Policy</a><a href="/privacy-policy/index.html">Privacy Policy</a><a href="/terms/index.html">Terms of Service</a></span></div></div></footer>
+  <script src="/app.js"></script>
+</body>
+</html>

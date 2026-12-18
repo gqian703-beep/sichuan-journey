@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Western Sichuan Travel Guide: Daocheng, Siguniang & Road Trips</title>
+  <meta name="description" content="Plan Western Sichuan with route options, altitude advice, Daocheng Yading, Mount Siguniang, Xinduqiao, Tibetan culture, and self-drive tips.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://sichuanjourney.com/attractions/western-sichuan/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Western Sichuan Travel Guide: Daocheng, Siguniang & Road Trips">
+  <meta property="og:description" content="Plan a Western Sichuan journey with practical route, transport, altitude, seasonal and road-trip advice.">
+  <meta property="og:url" content="https://sichuanjourney.com/attractions/western-sichuan/">
+  <meta property="og:image" content="https://sichuanjourney.com/images/og-default.jpg">
+  
+  <!-- 全站公共 CSS -->
+  <link rel="stylesheet" href="/style.css">
+  
+  <style>
+    /* 页面专属样式 */
+    .hero { min-height: 500px; display: flex; align-items: center; background: linear-gradient(90deg, rgba(23,33,43,.9), rgba(23,33,43,.6) 56%, rgba(23,33,43,.12)), url("/images/daocheng.jpg") center/cover; }
+    .hero-in { padding: 82px 0; max-width: 850px; }
+    .hero h1 { font-size: clamp(38px,6vw,65px); line-height: 1.08; letter-spacing: -1.8px; margin: 0 0 19px; color: #fff; }
+    .hero p { font-size: 18px; color: rgba(255,255,255,.9); max-width: 770px; margin: 0 0 27px; }
+    .hero .eyebrow { color: #f0b8b2; }
+
+    .quick-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 15px; margin-top: 34px; text-align: left; }
+    .quick { border: 1px solid var(--line); border-radius: 6px; padding: 19px; background: #fff; }
+    .quick b { display: block; color: var(--brand); font-size: 15px; margin-bottom: 5px; }
+    .quick p { font-size: 13px; color: var(--muted); margin: 0; }
+
+    .two { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; }
+    .photo { height: 370px; border-radius: 7px; overflow: hidden; background: #d9e0dc; }
+    .photo img { width: 100%; height: 100%; object-fit: cover; }
+    .copy p { color: var(--muted); margin: 0 0 14px; }
+    .copy h3 { font-size: 20px; margin: 22px 0 7px; }
+
+    .cards3 { display: grid; grid-template-columns: repeat(3,1fr); gap: 18px; }
+    .card { background: #fff; border: 1px solid var(--line); border-radius: 7px; overflow: hidden; }
+    .card-img { height: 190px; }
+    .card-img img { width: 100%; height: 100%; object-fit: cover; }
+    .card-body { padding: 19px; }
+    .card h3 { font-size: 19px; line-height: 1.3; margin: 0 0 8px; }
+    .card p { font-size: 14px; color: var(--muted); margin: 0; }
+    .card a { display: inline-block; color: var(--brand); font-size: 13px; font-weight: 800; margin-top: 12px; }
+
+    .route-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 18px; }
+    .route { padding: 23px; background: #fff; border: 1px solid var(--line); border-radius: 7px; }
+    .tag { font-size: 11px; color: var(--brand); font-weight: 850; text-transform: uppercase; letter-spacing: 1px; }
+    .route h3 { font-size: 20px; margin: 7px 0; }
+    .route p, .route li { font-size: 14px; color: var(--muted); }
+    .route p { margin: 0; }
+    .route ul { padding-left: 19px; margin: 13px 0 0; }
+    .notice { padding: 20px 22px; border-left: 4px solid var(--brand); background: #fff8f4; color: #5f514b; margin-top: 24px; font-size: 14px; }
+
+    .season-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 15px; }
+    .season { padding: 20px; border: 1px solid var(--line); border-radius: 6px; background: #fff; }
+    .season h3 { margin: 0 0 7px; font-size: 18px; }
+    .season p { font-size: 14px; color: var(--muted); margin: 0; }
+
+    .altitude-band { background: var(--dark); color: #fff; padding: 62px 0; }
+    .altitude-in { display: grid; grid-template-columns: 1fr 1fr; gap: 42px; align-items: center; }
+    .altitude-in h2 { font-size: clamp(28px,4vw,39px); line-height: 1.2; margin: 0 0 12px; color: #fff; }
+    .altitude-in p { color: rgba(255,255,255,.85); margin: 0 0 13px; }
+    .altitude-points { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .altitude-point { padding: 16px; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.15); border-radius: 5px; }
+    .altitude-point b { display: block; font-size: 14px; color: #fff; }
+    .altitude-point span { font-size: 13px; color: rgba(255,255,255,.75); }
+
+    .check-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 18px; }
+    .check { padding: 22px; border: 1px solid var(--line); border-radius: 6px; background: #fff; }
+    .check h3 { font-size: 18px; margin: 0 0 8px; }
+    .check p { font-size: 14px; color: var(--muted); margin: 0; }
+
+    .cta { background: var(--cream); padding: 62px 0; text-align: center; }
+    .cta h2 { font-size: clamp(29px,4vw,40px); margin: 0 0 12px; }
+    .cta p { max-width: 780px; margin: 0 auto 22px; color: var(--muted); }
+
+    @media(max-width:900px){ .quick-grid, .season-grid { grid-template-columns: repeat(2,1fr); } .cards3, .route-grid, .check-grid { grid-template-columns: repeat(2,1fr); } }
+    @media(max-width:650px){ .quick-grid, .cards3, .route-grid, .season-grid, .check-grid { grid-template-columns: 1fr; } .two, .altitude-in { grid-template-columns: 1fr; gap: 23px; } .photo { height: 245px; } .altitude-points { grid-template-columns: 1fr 1fr; } }
+  </style>
+</head>
+<body>
+<script src="/nav.js"></script>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-in">
+        <p class="eyebrow">A practical regional guide</p>
+        <h1>Western Sichuan Travel Guide</h1>
+        <p>Plan a journey through high mountain landscapes, wide valleys, grasslands and Tibetan-influenced towns. Compare route options, understand altitude and seasonal conditions, and prepare for the realities of travelling through Western Sichuan.</p>
+        <a class="btn btn-primary" href="#routes">Explore Route Options</a>
+      </div>
+    </section>
+
+    <section class="section container" style="text-align: center; padding-bottom: 40px;">
+      <p class="eyebrow">Before you choose a route</p>
+      <h2 style="font-size:clamp(29px,4vw,42px); line-height:1.2; letter-spacing:-.8px; margin:0 0 15px;">What to Know About Travelling in Western Sichuan</h2>
+      <p style="max-width:900px; margin:auto; color:var(--muted); font-size:17px;">Western Sichuan is a large and geographically varied region, not a single compact sightseeing area. Distances can be long, roads climb through high passes, and conditions change with altitude, weather and season. Start by deciding how many days you have and which landscapes interest you most.</p>
+      <div class="quick-grid">
+        <div class="quick"><b>Long-distance routes</b><p>Build the itinerary around realistic driving times and overnight stops.</p></div>
+        <div class="quick"><b>High altitude</b><p>Allow time to acclimatize and avoid rushing to higher elevations.</p></div>
+        <div class="quick"><b>Seasonal conditions</b><p>Weather, road conditions and scenery vary significantly through the year.</p></div>
+        <div class="quick"><b>Independent travel</b><p>Prepare for changing road conditions, limited services and flexible schedules.</p></div>
+      </div>
+    </section>
+
+    <section class="section soft">
+      <div class="container two">
+        <div class="copy">
+          <p class="eyebrow">Understand the region</p>
+          <h2 style="font-size:clamp(29px,4vw,42px); line-height:1.2; margin:0 0 15px;">A Landscape of Mountains, Valleys and Plateau Towns</h2>
+          <p>Western Sichuan includes several distinct travel environments, from mountain valleys closer to the Sichuan Basin to high plateau landscapes farther west. A route may pass through forested slopes, alpine meadows, snow-covered peaks, rivers and settlements with strong Tibetan cultural influences.</p>
+          <p>Because the region is extensive, avoid treating every destination as a quick side trip from Chengdu. Choose a geographic corridor and give it enough time. This usually creates a more comfortable journey than connecting too many distant places in a few days.</p>
+          <h3>Respect local communities and customs</h3>
+          <p>Visitors may encounter Tibetan Buddhist monasteries, prayer flags, local markets and traditional settlements. Be considerate when photographing people or religious sites, follow posted rules, and ask permission where appropriate.</p>
+        </div>
+        <div class="photo">
+          <img src="/images/siguniang.jpg" alt="Snow-covered mountain peaks rising above a mountain valley" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="routes">
+      <div class="section-head">
+        <p class="eyebrow">Choose a travel style</p>
+        <h2 style="font-size:clamp(29px,4vw,42px); line-height:1.2; margin:0 0 15px;">Western Sichuan Route Options</h2>
+        <p>These are broad planning patterns, not fixed day-by-day itineraries. Adjust routing for season, road conditions, altitude response, accommodation availability and your starting point.</p>
+      </div>
+      <div class="route-grid">
+        <article class="route">
+          <span class="tag">Shorter mountain escape</span>
+          <h3>Chengdu – Kangding – Xinduqiao</h3>
+          <p>A popular introduction to mountain scenery west of Chengdu, with high passes, open valleys and broad plateau-style landscapes.</p>
+          <ul>
+            <li>Useful for a shorter regional trip</li>
+            <li>Allow time for the mountain road journey</li>
+            <li>Check pass and weather conditions</li>
+          </ul>
+        </article>
+        <article class="route">
+          <span class="tag">Mountain scenery focus</span>
+          <h3>Chengdu – Mount Siguniang Area</h3>
+          <p>A route for travellers interested in dramatic peaks, alpine valleys and outdoor scenery. Choose valley visits and walking options according to fitness and conditions.</p>
+          <ul>
+            <li>Suitable for nature and photography interests</li>
+            <li>Plan local transfers and park access</li>
+            <li>Do not underestimate altitude</li>
+          </ul>
+        </article>
+        <article class="route">
+          <span class="tag">Longer plateau journey</span>
+          <h3>Western Sichuan – Daocheng Yading</h3>
+          <p>A longer journey into high-altitude landscapes, with demanding transfers and a need for careful acclimatization and schedule flexibility.</p>
+          <ul>
+            <li>Better with sufficient days available</li>
+            <li>Build in rest and contingency time</li>
+            <li>Prepare for high-altitude walking</li>
+          </ul>
+        </article>
+      </div>
+      <div class="notice"><strong>Route-planning principle:</strong> Do not estimate a mountain journey by straight-line distance alone. Road alignment, elevation changes, construction, weather and traffic can make actual travel much longer than a map suggests.</div>
+    </section>
+
+    <section class="section soft">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Two well-known destinations</p>
+          <h2 style="font-size:clamp(29px,4vw,42px); line-height:1.2; margin:0 0 15px;">Landscapes to Consider in Western Sichuan</h2>
+          <p>These destinations are part of the wider regional picture. Use their dedicated guides for detailed attraction information rather than trying to cover every site in this regional overview.</p>
+        </div>
+        <div class="cards3">
+          <article class="card">
+            <div class="card-img"><img src="/images/daocheng.jpg" alt="High mountain landscape with open alpine scenery" loading="lazy"></div>
+            <div class="card-body">
+              <h3>Daocheng Yading</h3>
+              <p>Known for sacred mountain scenery, alpine lakes and high-altitude trekking environments. Plan carefully for elevation, walking distances and weather.</p>
+              <a href="/attractions/daocheng-yading/index.html">Explore Daocheng Yading →</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-img"><img src="/images/siguniang.jpg" alt="Rugged snow-covered mountain range" loading="lazy"></div>
+            <div class="card-body">
+              <h3>Mount Siguniang</h3>
+              <p>A mountain area associated with striking peaks, valleys and outdoor activities. Choose the right valley and walking plan for your available time and experience.</p>
+              <a href="/attractions/mount-siguniang/index.html">Explore Mount Siguniang →</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-img"><img src="/images/xinduqiao.jpg" alt="Mountain grassland and river" loading="lazy"></div>
+            <div class="card-body">
+              <h3>Xinduqiao and the Scenic Roads</h3>
+              <p>Xinduqiao is often included in western Sichuan road trips for its open valleys, mountain views and changing light. Treat it as part of a wider route, not a guaranteed quick stop.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="altitude-band">
+      <div class="container altitude-in">
+        <div>
+          <p class="eyebrow" style="color:#f0b8b2">A key part of trip preparation</p>
+          <h2>Altitude: Plan Gradually, Not Aggressively</h2>
+          <p>Altitude is one of the most important practical considerations in Western Sichuan. Some routes climb quickly from lower-elevation cities to high passes and plateau destinations. People respond differently, and physical fitness does not guarantee protection from altitude illness.</p>
+          <p>Build a gradual ascent where possible, keep the first days flexible, avoid strenuous activity immediately after reaching a higher elevation, and seek medical advice before travel if you have relevant health concerns. If symptoms become severe or worsen, descend and seek medical help.</p>
+          <a class="btn btn-primary" href="/travel-tips/sichuan-altitude-guide/index.html">Read the Altitude Guide</a>
+        </div>
+        <div class="altitude-points">
+          <div class="altitude-point"><b>Ascend gradually</b><span>Avoid unnecessary rapid gains in sleeping altitude.</span></div>
+          <div class="altitude-point"><b>Keep the first day light</b><span>Rest and observe how you feel after arriving.</span></div>
+          <div class="altitude-point"><b>Know warning signs</b><span>Do not ignore worsening headache, nausea, dizziness or unusual fatigue.</span></div>
+          <div class="altitude-point"><b>Have a fallback plan</b><span>Allow schedule flexibility to rest or descend if needed.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container">
+      <div class="section-head">
+        <p class="eyebrow">Match the route to the season</p>
+        <h2 style="font-size:clamp(29px,4vw,42px); line-height:1.2; margin:0 0 15px;">When to Visit Western Sichuan</h2>
+        <p>There is no single best season for every route. Conditions differ between valleys, mountain passes and high-altitude destinations, and the same month can bring different weather at different elevations.</p>
+      </div>
+      <div class="season-grid">
+        <div class="season"><h3>Spring</h3><p>Some lower areas begin to warm, while higher routes may still have cold conditions or lingering snow. Check access and road reports before departure.</p></div>
+        <div class="season"><h3>Summer</h3><p>Mountain scenery is often lush, but rain can affect visibility, road conditions and travel times. Keep buffer time and avoid overpacked schedules.</p></div>
+        <div class="season"><h3>Autumn</h3><p>Often attractive for clear days and changing foliage in suitable areas. Popular destinations can be busy, so arrange transport and accommodation ahead.</p></div>
+        <div class="season"><h3>Winter</h3><p>Cold temperatures, snow and ice can make some routes more challenging. Check closures, vehicle requirements and local conditions before setting out.</p></div>
+      </div>
+      <p style="margin-top:30px"><a class="btn btn-outline" style="color:var(--dark); border-color:var(--line);" href="/best-time-to-visit-sichuan/index.html">See Best Time to Visit Guide</a></p>
+    </section>
+
+    <section class="section soft">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Getting around</p>
+          <h2 style="font-size:clamp(29px,4vw,42px); line-height:1.2; margin:0 0 15px;">Transport and Self-Drive Planning</h2>
+          <p>Western Sichuan travel often involves long road transfers. The right transport choice depends on your driving experience, route complexity, group size, language needs and tolerance for changing conditions.</p>
+        </div>
+        <div class="check-grid">
+          <div class="check">
+            <h3>Private Driver or Guided Tour</h3>
+            <p>Can reduce the burden of mountain driving and help coordinate stops, accommodation and route changes. Confirm the vehicle, driver experience, inclusions and emergency arrangements.</p>
+          </div>
+          <div class="check">
+            <h3>Self-Drive</h3>
+            <p>Offers flexibility but requires confidence on mountain roads, careful route research and awareness of local driving rules. Check vehicle suitability, insurance, permits and road restrictions before booking.</p>
+          </div>
+          <div class="check">
+            <h3>Public Transport</h3>
+            <p>Can work for some major towns and gateways, but may not connect conveniently to remote scenic areas. Confirm current schedules and the final-mile transfer before relying on it.</p>
+          </div>
+        </div>
+        <div class="notice"><strong>Before driving:</strong> Check current road and weather conditions, fuel availability, daylight hours, vehicle requirements and any local traffic controls. Avoid night driving on unfamiliar mountain roads where possible, and never assume a route is open because it appears on a map.</div>
+      </div>
+    </section>
+
+    <section class="section container">
+      <div class="two">
+        <div class="photo">
+          <img src="/images/sichuan-road.jpg" alt="Mountain road and dramatic alpine peaks" loading="lazy">
+        </div>
+        <div class="copy">
+          <p class="eyebrow">Practical preparation</p>
+          <h2 style="font-size:clamp(29px,4vw,42px); line-height:1.2; margin:0 0 15px;">What to Prepare for a Western Sichuan Road Trip</h2>
+          <h3>Clothing for changing conditions</h3>
+          <p>Pack layers rather than relying on one heavy jacket. Temperatures can change considerably between sunny afternoons, shaded valleys, high passes and evenings.</p>
+          <h3>Food, water and essential supplies</h3>
+          <p>Carry water, snacks, personal medication and basic travel necessities, especially on longer transfer days where services may be limited or spread out.</p>
+          <h3>Flexible timing</h3>
+          <p>Build spare time into the itinerary. Weather, road works, traffic and altitude adjustment can all affect the pace of a trip.</p>
+          <h3>Respectful local travel</h3>
+          <p>Follow local guidance at monasteries and cultural sites, ask before photographing people, and avoid disturbing wildlife or fragile natural areas.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="container">
+        <p class="eyebrow">Plan with realistic distances and timing</p>
+        <h2>Ready to Plan Your Western Sichuan Journey?</h2>
+        <p>Compare a regional road trip with a dedicated destination visit, then choose a pace that leaves room for altitude adjustment, changing weather and time on the road.</p>
+        <a class="btn btn-primary" href="/tours/index.html">Explore Sichuan Tours</a>
+      </div>
+    </section>
+
+    <section class="section container">
+      <p class="eyebrow">Common questions</p>
+      <h2 style="font-size:clamp(29px,4vw,42px); margin:0 0 15px;">Western Sichuan Travel Guide: FAQs</h2>
+      <div class="faq-list" style="max-width:900px;">
+        <div class="faq-item"><h3>What is considered Western Sichuan?</h3><p>Western Sichuan refers to a broad region west of the Sichuan Basin, including mountain valleys, plateau areas and Tibetan-influenced communities. Exact boundaries can vary by travel context, so plan around specific destinations and routes.</p></div>
+        <div class="faq-item"><h3>How many days do I need for a Western Sichuan road trip?</h3><p>It depends on the route and how far west you plan to travel. Shorter trips can focus on areas closer to Chengdu, while routes to high-altitude destinations such as Daocheng Yading require more time for transfers, sightseeing and acclimatization.</p></div>
+        <div class="faq-item"><h3>Is Western Sichuan suitable for a self-drive trip?</h3><p>It can suit experienced and well-prepared drivers, but mountain roads, elevation, weather and long distances make planning important. Check current road conditions, legal driving requirements, insurance and vehicle suitability before departure.</p></div>
+        <div class="faq-item"><h3>When is the best time to visit Western Sichuan?</h3><p>The best timing depends on the route and scenery you want. Spring and winter can bring snow or access challenges at higher elevations; summer can be rainy; autumn is popular in many areas.</p></div>
+        <div class="faq-item"><h3>Do I need to worry about altitude in Western Sichuan?</h3><p>Yes. Many destinations and road passes are at high elevation, and some routes gain altitude quickly. Plan gradual ascent where possible, keep the schedule flexible and learn the symptoms of altitude illness before travelling.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 全站统一页脚 -->
+  <footer class="site-footer"><div class="container"><div class="footer-grid">
+    <div><a class="footer-brand" href="/index.html">Sichuan<span>Journey</span></a><p>An independent travel guide to Sichuan, helping international visitors compare attractions, routes, food and practical travel information.</p></div>
+    <div><h2>Explore</h2><ul><li><a href="/attractions/index.html">All Attractions</a></li><li><a href="/tours/index.html">Sichuan Tours</a></li><li><a href="/destinations/chengdu/index.html">Chengdu Guide</a></li><li><a href="/attractions/western-sichuan/index.html">Western Sichuan</a></li></ul></div>
+    <div><h2>Plan</h2><ul><li><a href="/sichuan-facts/index.html">Travel Facts</a></li><li><a href="/transportation/index.html">Transportation</a></li><li><a href="/best-time-to-visit-sichuan/index.html">Best Time to Visit</a></li><li><a href="/travel-tips/sichuan-altitude-guide/index.html">Altitude Guide</a></li></ul></div>
+    <div><h2>More</h2><ul><li><a href="/dining/index.html">Food Guide</a></li><li><a href="/travel-tips/index.html">Travel Tips</a></li><li><a href="/tours/index.html">Request a Quote</a></li><li><a href="/contact/index.html">Contact Us</a></li></ul></div>
+    <div><h2>Article Topics</h2><ul><li><a href="/travel-articles/index.html">All Travel Articles</a></li><li><a href="/travel-articles/itineraries/index.html">Itineraries</a></li><li><a href="/travel-articles/seasonal-travel/index.html">Seasonal Travel</a></li><li><a href="/travel-articles/travel-planning/index.html">Travel Planning</a></li><li><a href="/travel-articles/culture-history/index.html">Culture & History</a></li><li><a href="/travel-articles/food-culture/index.html">Food & Local Life</a></li></ul></div>
+  </div><div class="footer-bottom"><span>© 2026 Sichuan Journey. All rights reserved.</span><span>Travel conditions, ticket rules and opening hours can change. Check official sources before departure.</span><span><a href="/editorial-policy/index.html">Editorial Policy</a><a href="/privacy-policy/index.html">Privacy Policy</a><a href="/terms/index.html">Terms of Service</a></span></div></div></footer>
+  <script src="/app.js"></script>
+</body>
+</html>
