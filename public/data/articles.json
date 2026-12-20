@@ -1,243 +1,252 @@
-
 [
-  {
-    "id": "how-to-plan-a-sichuan-trip",
-    "title": "How to Plan a Sichuan Trip",
-    "url": "/travel-articles/travel-planning/how-to-plan-a-sichuan-trip/",
-    "category": "travel-planning",
-    "description": "Plan your first Sichuan trip with realistic route ideas, trip-length advice, transport tips and guidance for Chengdu, Jiuzhaigou, Huanglong and Western Sichuan.",
-    "image": "",
-    "date": "",
-    "status": "published"
-  },
-  {
-    "id": "what-to-pack-for-a-sichuan-trip",
-    "title": "What to Pack for a Sichuan Trip",
-    "url": "/travel-articles/travel-planning/what-to-pack-for-a-sichuan-trip/",
-    "category": "travel-planning",
-    "description": "Prepare for changing weather, city sightseeing and mountain destinations with a practical packing approach.",
-    "image": "",
-    "date": "",
-    "status": "published"
-  },
-  {
-    "id": "how-to-spend-3-days-in-sichuan",
-    "title": "How to Spend 3 Days in Sichuan: Best Destinations and Daily Routes",
-    "url": "/travel-articles/itineraries/how-to-spend-3-days-in-sichuan/",
-    "category": "itineraries",
-    "description": "Plan 3 days in Sichuan with a practical Chengdu-based itinerary, daily routes, panda visits and day-trip options to Leshan, Dujiangyan and Mount Qingcheng.",
-    "image": "",
-    "date": "2026-11-11",
-    "status": "published"
-  },
-  {
-    "id": "4-days-in-sichuan",
-    "title": "4 Days in Sichuan: A Balanced Itinerary for Culture, Nature and Food",
-    "url": "/travel-articles/itineraries/4-days-in-sichuan/",
-    "category": "itineraries",
-    "description": "Plan 4 days in Sichuan with a balanced Chengdu itinerary, giant pandas, historic sites, local food and day trips to Leshan and Dujiangyan.",
-    "image": "",
-    "date": "2026-11-12",
-    "status": "published"
-  },
-  {
-    "id": "sichuan-autumn-best-destinations",
-    "title": "Sichuan in Autumn: 7 Best Places for Fall Colors",
-    "url": "/travel-articles/seasonal-travel/sichuan-autumn-best-destinations/",
-    "category": "seasonal-travel",
-    "description": "Discover the best places to see autumn colors in Sichuan, from Jiuzhaigou's golden forests to Daocheng Yading's mountain scenery.",
-    "image": "",
-    "date": "2026-11-13",
-    "status": "published"
-  },
-  {
-    "id": "best-season-to-visit-sichuan-first-time-travelers",
-    "title": "Best Season to Visit Sichuan for First-Time Travelers",
-    "url": "/travel-articles/seasonal-travel/best-season-to-visit-sichuan-first-time-travelers/",
-    "category": "seasonal-travel",
-    "description": "Planning your first trip to Sichuan? Compare spring, summer, autumn and winter by region, weather, crowds and travel style to choose the right season.",
-    "image": "",
-    "date": "2026-11-14",
-    "status": "published"
-},
-{
-  "id": "three-kingdoms-sichuan-history-sites",
-  "title": "Three Kingdoms History in Sichuan: 4 Historic Sites to Visit",
-  "url": "/travel-articles/culture-history/three-kingdoms-sichuan-history-sites/",
-  "category": "culture-history",
-  "description": "Explore Sichuan's Three Kingdoms history through Wuhou Shrine, Zhaohua Ancient City, Jianmen Pass and Baima Pass, with practical tips for visiting.",
-  "image": "",
-  "date": "2026-11-16",
-  "status": "published"
-},
-{
-  "id": "qin-conquest-sichuan-history",
-  "title": "Qin Conquest of Sichuan: How It Changed the Region",
-  "url": "/travel-articles/culture-history/qin-conquest-sichuan-history/",
-  "category": "culture-history",
-  "description": "Discover how the Qin conquest of Shu and Ba reshaped Sichuan through new administration, migration, roads, irrigation and lasting cultural change.",
-  "image": "",
-  "date": "2026-11-17",
-  "status": "published"
-},
-{
-  "id": "why-is-sichuan-food-so-spicy",
-  "title": "Why Is Sichuan Food So Spicy? Understanding Its Unique Flavours",
-  "url": "/travel-articles/food-culture/why-is-sichuan-food-so-spicy/",
-  "category": "food-culture",
-  "description": "Discover why Sichuan food is famous for its spicy, numbing mala flavour, how chillies and Sichuan pepper work together, and what to order if you prefer milder food.",
-  "image": "",
-  "date": "2026-11-23",
-  "status": "published"
-},
-{
-  "id": "what-makes-sichuan-cuisine-different",
-  "title": "What Makes Sichuan Cuisine Different From Other Chinese Food?",
-  "url": "/travel-articles/food-culture/what-makes-sichuan-cuisine-different/",
-  "category": "food-culture",
-  "description": "Discover what makes Sichuan cuisine different from other Chinese food, including mala flavors, fermented seasonings, cooking techniques and regional specialties.",
-  "image": "",
-  "date": "2026-11-24",
-  "status": "published"
-},
-{
-  "id": "6-days-in-sichuan-itinerary",
-  "title": "6 Days in Sichuan: How to Combine Cities, Mountains and Heritage Sites",
-  "url": "/travel-articles/itineraries/6-days-in-sichuan-itinerary/",
-  "category": "itineraries",
-  "description": "Plan a balanced six-day Sichuan trip connecting Chengdu, Sanxingdui, Dujiangyan, Mount Qingcheng, Leshan and Mount Emei.",
-  "image": "",
-  "date": "2026-11-25",
-  "status": "published"
-},
-{
-  "id": "sichuan-winter-snow-scenery",
-  "title": "Sichuan in Winter: Where to See Snow and Enjoy Winter Scenery",
-  "url": "/travel-articles/seasonal-travel/sichuan-winter-snow-scenery/",
-  "category": "seasonal-travel",
-  "description": "Discover where to see snow in Sichuan in winter, from Xiling Snow Mountain and Mount Emei to Jiuzhaigou, Bipenggou and Western Sichuan.",
-  "image": "",
-  "date": "2026-11-26",
-  "status": "published"
-},
-{
-  "id": "choose-first-sichuan-travel-route",
-  "title": "How to Choose the Right Travel Route for Your First Sichuan Holiday",
-  "url": "/travel-articles/itineraries/choose-first-sichuan-travel-route/",
-  "category": "itineraries",
-  "description": "Choose a realistic first Sichuan route by trip length, region, interests and transport, with sample itineraries from four to fourteen days.",
-  "image": "",
-  "date": "2026-11-28",
-  "status": "published"
-},
-{
-  "id": "sichuan-travel-by-season",
-  "title": "Sichuan Travel by Season: How to Choose the Right Time for Your Trip",
-  "url": "/travel-articles/seasonal-travel/sichuan-travel-by-season/",
-  "category": "seasonal-travel",
-  "description": "Compare Sichuan in spring, summer, autumn and winter. Learn how weather, altitude, scenery, crowds and transport affect the best time for your trip.",
-  "image": "",
-  "date": "2026-11-29",
-  "status": "published"
-},
-{
-  "id": "why-sichuan-is-called-land-of-abundance",
-  "title": "Why Has Sichuan Been Called the Land of Abundance?",
-  "url": "/travel-articles/culture-history/why-sichuan-is-called-land-of-abundance/",
-  "category": "culture-history",
-  "description": "Discover why Sichuan is known as the Land of Abundance, from the fertile Chengdu Plain and Dujiangyan irrigation system to its rivers, climate and history.",
-  "image": "",
-  "date": "2026-11-30",
-  "status": "published"
-},
-{
-  "id": "why-are-sanxingdui-bronze-masks-so-unusual",
-  "title": "Why Are Sanxingdui Bronze Masks So Unusual?",
-  "url": "/travel-articles/culture-history/why-are-sanxingdui-bronze-masks-so-unusual/",
-  "category": "culture-history",
-  "description": "Discover why Sanxingdui bronze masks have protruding eyes, oversized ears and monumental forms, and what their design reveals about ancient Shu ritual culture and bronze craftsmanship.",
-  "image": "",
-  "date": "2026-12-01",
-  "status": "published"
-},
-{
-  "id": "how-did-sichuan-become-one-of-chinas-most-famous-food-regions",
-  "title": "How Did Sichuan Become One of China's Most Famous Food Regions?",
-  "url": "/travel-articles/food-culture/how-did-sichuan-become-one-of-chinas-most-famous-food-regions/",
-  "category": "food-culture",
-  "description": "Explore how the Chengdu Plain, migration, chilli peppers, Sichuan pepper, fermented seasonings and cooking traditions shaped Sichuan's famous regional cuisine.",
-  "image": "",
-  "date": "2026-12-02",
-  "status": "published"
-},
-{
-  "id": "difference-between-sichuan-cuisine-and-chongqing-cuisine",
-  "title": "What Is the Difference Between Sichuan Cuisine and Chongqing Cuisine?",
-  "url": "/travel-articles/food-culture/difference-between-sichuan-cuisine-and-chongqing-cuisine/",
-  "category": "food-culture",
-  "description": "Compare Sichuan and Chongqing cuisine beyond the stereotype: shared roots, flavour profiles, hotpot, noodles, signature dishes and what travellers should order.",
-  "image": "",
-  "date": "2026-12-03",
-  "status": "published"
-},
-{
-  "id": "what-to-know-before-traveling-to-sichuan",
-  "title": "What Should You Know Before Traveling to Sichuan, China?",
-  "url": "/travel-articles/travel-planning/what-to-know-before-traveling-to-sichuan/",
-  "category": "travel-planning",
-  "description": "Planning a trip to Sichuan, China? Prepare for entry rules, mobile payments, internet access, transport, weather, altitude, bookings and regional travel.",
-  "image": "",
-  "date": "2026-12-04",
-  "status": "published"
-},
-{
-  "id": "is-sichuan-suitable-for-first-time-visitors-to-china",
-  "title": "Is Sichuan Suitable for First-Time Visitors to China?",
-  "url": "/travel-articles/travel-planning/is-sichuan-suitable-for-first-time-visitors-to-china/",
-  "category": "travel-planning",
-  "description": "Find out whether Sichuan is a good first destination in China, with practical advice on Chengdu, language, payments, internet access, transport, food and regional travel.",
-  "image": "",
-  "date": "2026-12-07",
-  "status": "published"
-},
-{
-  "id": "how-much-does-a-trip-to-sichuan-cost",
-  "title": "How Much Does a Trip to Sichuan Cost for International Travelers?",
-  "url": "/travel-articles/travel-planning/how-much-does-a-trip-to-sichuan-cost/",
-  "category": "travel-planning",
-  "description": "Compare realistic Sichuan travel budget ranges, major expenses, destination costs and the travel styles best suited to Chengdu, Leshan, Mount Emei, Jiuzhaigou and Western Sichuan.",
-  "image": "",
-  "date": "2026-12-10",
-  "status": "published"
-},
-{
-  "id": "a-practical-sichuan-itinerary-for-travelers-with-limited-vacation-time",
-  "title": "A Practical Sichuan Itinerary for Travelers with Limited Vacation Time",
-  "url": "/travel-articles/travel-planning/a-practical-sichuan-itinerary-for-travelers-with-limited-vacation-time/",
-  "category": "travel-planning",
-  "description": "Short on vacation days? Build a realistic Sichuan itinerary for 3, 5, 7 or 10 days, with route choices, travel-time trade-offs and destination advice.",
-  "image": "",
-  "date": "2026-12-11",
-  "status": "published"
-},
-{
-  "id": "sichuan-in-december-winter-scenery-snow-travel-planning",
-  "title": "Sichuan in December: Winter Scenery, Snow and Travel Planning",
-  "url": "/travel-articles/seasonal-travel/sichuan-in-december-winter-scenery-snow-travel-planning/",
-  "category": "seasonal-travel",
-  "description": "Plan a December trip to Sichuan with realistic weather expectations, winter scenery, snow destinations, regional route ideas, packing advice and current access checks.",
-  "image": "",
-  "date": "2026-12-12",
-  "status": "published"
-},
-{
-  "id": "10-days-in-sichuan-independent-travel-itinerary",
-  "title": "10 Days in Sichuan: A Complete Route for Independent Travelers",
-  "url": "/travel-articles/itineraries/10-days-in-sichuan-independent-travel-itinerary/",
-  "category": "itineraries",
-  "description": "Plan 10 days in Sichuan independently with a practical Chengdu, Sanxingdui, Dujiangyan, Jiuzhaigou and Huanglong itinerary, transport advice and booking tips.",
-  "image": "",
-  "date": "",
-  "status": "published"
-}
+    {
+        "id":  "how-to-plan-a-sichuan-trip",
+        "title":  "How to Plan a Sichuan Trip",
+        "url":  "/travel-articles/travel-planning/how-to-plan-a-sichuan-trip/",
+        "category":  "travel-planning",
+        "description":  "Plan your first Sichuan trip with realistic route ideas, trip-length advice, transport tips and guidance for Chengdu, Jiuzhaigou, Huanglong and Western Sichuan.",
+        "image":  "",
+        "date":  "",
+        "status":  "published"
+    },
+    {
+        "id":  "what-to-pack-for-a-sichuan-trip",
+        "title":  "What to Pack for a Sichuan Trip",
+        "url":  "/travel-articles/travel-planning/what-to-pack-for-a-sichuan-trip/",
+        "category":  "travel-planning",
+        "description":  "Prepare for changing weather, city sightseeing and mountain destinations with a practical packing approach.",
+        "image":  "",
+        "date":  "",
+        "status":  "published"
+    },
+    {
+        "id":  "how-to-spend-3-days-in-sichuan",
+        "title":  "How to Spend 3 Days in Sichuan: Best Destinations and Daily Routes",
+        "url":  "/travel-articles/itineraries/how-to-spend-3-days-in-sichuan/",
+        "category":  "itineraries",
+        "description":  "Plan 3 days in Sichuan with a practical Chengdu-based itinerary, daily routes, panda visits and day-trip options to Leshan, Dujiangyan and Mount Qingcheng.",
+        "image":  "",
+        "date":  "2026-11-11",
+        "status":  "published"
+    },
+    {
+        "id":  "4-days-in-sichuan",
+        "title":  "4 Days in Sichuan: A Balanced Itinerary for Culture, Nature and Food",
+        "url":  "/travel-articles/itineraries/4-days-in-sichuan/",
+        "category":  "itineraries",
+        "description":  "Plan 4 days in Sichuan with a balanced Chengdu itinerary, giant pandas, historic sites, local food and day trips to Leshan and Dujiangyan.",
+        "image":  "",
+        "date":  "2026-11-12",
+        "status":  "published"
+    },
+    {
+        "id":  "sichuan-autumn-best-destinations",
+        "title":  "Sichuan in Autumn: 7 Best Places for Fall Colors",
+        "url":  "/travel-articles/seasonal-travel/sichuan-autumn-best-destinations/",
+        "category":  "seasonal-travel",
+        "description":  "Discover the best places to see autumn colors in Sichuan, from Jiuzhaigou\u0027s golden forests to Daocheng Yading\u0027s mountain scenery.",
+        "image":  "",
+        "date":  "2026-11-13",
+        "status":  "published"
+    },
+    {
+        "id":  "best-season-to-visit-sichuan-first-time-travelers",
+        "title":  "Best Season to Visit Sichuan for First-Time Travelers",
+        "url":  "/travel-articles/seasonal-travel/best-season-to-visit-sichuan-first-time-travelers/",
+        "category":  "seasonal-travel",
+        "description":  "Planning your first trip to Sichuan? Compare spring, summer, autumn and winter by region, weather, crowds and travel style to choose the right season.",
+        "image":  "",
+        "date":  "2026-11-14",
+        "status":  "published"
+    },
+    {
+        "id":  "three-kingdoms-sichuan-history-sites",
+        "title":  "Three Kingdoms History in Sichuan: 4 Historic Sites to Visit",
+        "url":  "/travel-articles/culture-history/three-kingdoms-sichuan-history-sites/",
+        "category":  "culture-history",
+        "description":  "Explore Sichuan\u0027s Three Kingdoms history through Wuhou Shrine, Zhaohua Ancient City, Jianmen Pass and Baima Pass, with practical tips for visiting.",
+        "image":  "",
+        "date":  "2026-11-16",
+        "status":  "published"
+    },
+    {
+        "id":  "qin-conquest-sichuan-history",
+        "title":  "Qin Conquest of Sichuan: How It Changed the Region",
+        "url":  "/travel-articles/culture-history/qin-conquest-sichuan-history/",
+        "category":  "culture-history",
+        "description":  "Discover how the Qin conquest of Shu and Ba reshaped Sichuan through new administration, migration, roads, irrigation and lasting cultural change.",
+        "image":  "",
+        "date":  "2026-11-17",
+        "status":  "published"
+    },
+    {
+        "id":  "why-is-sichuan-food-so-spicy",
+        "title":  "Why Is Sichuan Food So Spicy? Understanding Its Unique Flavours",
+        "url":  "/travel-articles/food-culture/why-is-sichuan-food-so-spicy/",
+        "category":  "food-culture",
+        "description":  "Discover why Sichuan food is famous for its spicy, numbing mala flavour, how chillies and Sichuan pepper work together, and what to order if you prefer milder food.",
+        "image":  "",
+        "date":  "2026-11-23",
+        "status":  "published"
+    },
+    {
+        "id":  "what-makes-sichuan-cuisine-different",
+        "title":  "What Makes Sichuan Cuisine Different From Other Chinese Food?",
+        "url":  "/travel-articles/food-culture/what-makes-sichuan-cuisine-different/",
+        "category":  "food-culture",
+        "description":  "Discover what makes Sichuan cuisine different from other Chinese food, including mala flavors, fermented seasonings, cooking techniques and regional specialties.",
+        "image":  "",
+        "date":  "2026-11-24",
+        "status":  "published"
+    },
+    {
+        "id":  "6-days-in-sichuan-itinerary",
+        "title":  "6 Days in Sichuan: How to Combine Cities, Mountains and Heritage Sites",
+        "url":  "/travel-articles/itineraries/6-days-in-sichuan-itinerary/",
+        "category":  "itineraries",
+        "description":  "Plan a balanced six-day Sichuan trip connecting Chengdu, Sanxingdui, Dujiangyan, Mount Qingcheng, Leshan and Mount Emei.",
+        "image":  "",
+        "date":  "2026-11-25",
+        "status":  "published"
+    },
+    {
+        "id":  "sichuan-winter-snow-scenery",
+        "title":  "Sichuan in Winter: Where to See Snow and Enjoy Winter Scenery",
+        "url":  "/travel-articles/seasonal-travel/sichuan-winter-snow-scenery/",
+        "category":  "seasonal-travel",
+        "description":  "Discover where to see snow in Sichuan in winter, from Xiling Snow Mountain and Mount Emei to Jiuzhaigou, Bipenggou and Western Sichuan.",
+        "image":  "",
+        "date":  "2026-11-26",
+        "status":  "published"
+    },
+    {
+        "id":  "choose-first-sichuan-travel-route",
+        "title":  "How to Choose the Right Travel Route for Your First Sichuan Holiday",
+        "url":  "/travel-articles/itineraries/choose-first-sichuan-travel-route/",
+        "category":  "itineraries",
+        "description":  "Choose a realistic first Sichuan route by trip length, region, interests and transport, with sample itineraries from four to fourteen days.",
+        "image":  "",
+        "date":  "2026-11-28",
+        "status":  "published"
+    },
+    {
+        "id":  "sichuan-travel-by-season",
+        "title":  "Sichuan Travel by Season: How to Choose the Right Time for Your Trip",
+        "url":  "/travel-articles/seasonal-travel/sichuan-travel-by-season/",
+        "category":  "seasonal-travel",
+        "description":  "Compare Sichuan in spring, summer, autumn and winter. Learn how weather, altitude, scenery, crowds and transport affect the best time for your trip.",
+        "image":  "",
+        "date":  "2026-11-29",
+        "status":  "published"
+    },
+    {
+        "id":  "why-sichuan-is-called-land-of-abundance",
+        "title":  "Why Has Sichuan Been Called the Land of Abundance?",
+        "url":  "/travel-articles/culture-history/why-sichuan-is-called-land-of-abundance/",
+        "category":  "culture-history",
+        "description":  "Discover why Sichuan is known as the Land of Abundance, from the fertile Chengdu Plain and Dujiangyan irrigation system to its rivers, climate and history.",
+        "image":  "",
+        "date":  "2026-11-30",
+        "status":  "published"
+    },
+    {
+        "id":  "why-are-sanxingdui-bronze-masks-so-unusual",
+        "title":  "Why Are Sanxingdui Bronze Masks So Unusual?",
+        "url":  "/travel-articles/culture-history/why-are-sanxingdui-bronze-masks-so-unusual/",
+        "category":  "culture-history",
+        "description":  "Discover why Sanxingdui bronze masks have protruding eyes, oversized ears and monumental forms, and what their design reveals about ancient Shu ritual culture and bronze craftsmanship.",
+        "image":  "",
+        "date":  "2026-12-01",
+        "status":  "published"
+    },
+    {
+        "id":  "how-did-sichuan-become-one-of-chinas-most-famous-food-regions",
+        "title":  "How Did Sichuan Become One of China\u0027s Most Famous Food Regions?",
+        "url":  "/travel-articles/food-culture/how-did-sichuan-become-one-of-chinas-most-famous-food-regions/",
+        "category":  "food-culture",
+        "description":  "Explore how the Chengdu Plain, migration, chilli peppers, Sichuan pepper, fermented seasonings and cooking traditions shaped Sichuan\u0027s famous regional cuisine.",
+        "image":  "",
+        "date":  "2026-12-02",
+        "status":  "published"
+    },
+    {
+        "id":  "difference-between-sichuan-cuisine-and-chongqing-cuisine",
+        "title":  "What Is the Difference Between Sichuan Cuisine and Chongqing Cuisine?",
+        "url":  "/travel-articles/food-culture/difference-between-sichuan-cuisine-and-chongqing-cuisine/",
+        "category":  "food-culture",
+        "description":  "Compare Sichuan and Chongqing cuisine beyond the stereotype: shared roots, flavour profiles, hotpot, noodles, signature dishes and what travellers should order.",
+        "image":  "",
+        "date":  "2026-12-03",
+        "status":  "published"
+    },
+    {
+        "id":  "what-to-know-before-traveling-to-sichuan",
+        "title":  "What Should You Know Before Traveling to Sichuan, China?",
+        "url":  "/travel-articles/travel-planning/what-to-know-before-traveling-to-sichuan/",
+        "category":  "travel-planning",
+        "description":  "Planning a trip to Sichuan, China? Prepare for entry rules, mobile payments, internet access, transport, weather, altitude, bookings and regional travel.",
+        "image":  "",
+        "date":  "2026-12-04",
+        "status":  "published"
+    },
+    {
+        "id":  "is-sichuan-suitable-for-first-time-visitors-to-china",
+        "title":  "Is Sichuan Suitable for First-Time Visitors to China?",
+        "url":  "/travel-articles/travel-planning/is-sichuan-suitable-for-first-time-visitors-to-china/",
+        "category":  "travel-planning",
+        "description":  "Find out whether Sichuan is a good first destination in China, with practical advice on Chengdu, language, payments, internet access, transport, food and regional travel.",
+        "image":  "",
+        "date":  "2026-12-07",
+        "status":  "published"
+    },
+    {
+        "id":  "how-much-does-a-trip-to-sichuan-cost",
+        "title":  "How Much Does a Trip to Sichuan Cost for International Travelers?",
+        "url":  "/travel-articles/travel-planning/how-much-does-a-trip-to-sichuan-cost/",
+        "category":  "travel-planning",
+        "description":  "Compare realistic Sichuan travel budget ranges, major expenses, destination costs and the travel styles best suited to Chengdu, Leshan, Mount Emei, Jiuzhaigou and Western Sichuan.",
+        "image":  "",
+        "date":  "2026-12-10",
+        "status":  "published"
+    },
+    {
+        "id":  "a-practical-sichuan-itinerary-for-travelers-with-limited-vacation-time",
+        "title":  "A Practical Sichuan Itinerary for Travelers with Limited Vacation Time",
+        "url":  "/travel-articles/travel-planning/a-practical-sichuan-itinerary-for-travelers-with-limited-vacation-time/",
+        "category":  "travel-planning",
+        "description":  "Short on vacation days? Build a realistic Sichuan itinerary for 3, 5, 7 or 10 days, with route choices, travel-time trade-offs and destination advice.",
+        "image":  "",
+        "date":  "2026-12-11",
+        "status":  "published"
+    },
+    {
+        "id":  "sichuan-in-december-winter-scenery-snow-travel-planning",
+        "title":  "Sichuan in December: Winter Scenery, Snow and Travel Planning",
+        "url":  "/travel-articles/seasonal-travel/sichuan-in-december-winter-scenery-snow-travel-planning/",
+        "category":  "seasonal-travel",
+        "description":  "Plan a December trip to Sichuan with realistic weather expectations, winter scenery, snow destinations, regional route ideas, packing advice and current access checks.",
+        "image":  "",
+        "date":  "2026-12-12",
+        "status":  "published"
+    },
+    {
+        "id":  "10-days-in-sichuan-independent-travel-itinerary",
+        "title":  "10 Days in Sichuan: A Complete Route for Independent Travelers",
+        "url":  "/travel-articles/itineraries/10-days-in-sichuan-independent-travel-itinerary/",
+        "category":  "itineraries",
+        "description":  "Plan 10 days in Sichuan independently with a practical Chengdu, Sanxingdui, Dujiangyan, Jiuzhaigou and Huanglong itinerary, transport advice and booking tips.",
+        "image":  "",
+        "date":  "",
+        "status":  "published"
+    },
+    {
+        "id":  "sanxingdui-and-ancient-shu",
+        "title":  "Sanxingdui and Ancient Shu: How Are They Connected?",
+        "url":  "/travel-articles/culture-history/sanxingdui-and-ancient-shu/",
+        "category":  "culture-history",
+        "description":  "Discover how Sanxingdui connects to the ancient Shu Kingdom, what its remarkable bronze discoveries reveal, and how Jinsha helps explain Sichuan\u0027s early history.",
+        "image":  "/images/sanxingdui-hero.jpg",
+        "date":  "2026-12-20",
+        "status":  "published"
+    }
 ]
