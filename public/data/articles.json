@@ -245,8 +245,19 @@
         "url":  "/travel-articles/culture-history/sanxingdui-and-ancient-shu/",
         "category":  "culture-history",
         "description":  "Discover how Sanxingdui connects to the ancient Shu Kingdom, what its remarkable bronze discoveries reveal, and how Jinsha helps explain Sichuan\u0027s early history.",
-        "image":  "/images/sanxingdui-hero.jpg",
+        "image":  "",
         "date":  "2026-12-20",
         "status":  "published"
-    }
+    },
+
+{
+  "id": "china-entry-requirements-before-visiting-sichuan",
+  "title": "How to Check China's Entry Requirements Before Visiting Sichuan",
+  "url": "/travel-articles/travel-planning/china-entry-requirements-before-visiting-sichuan/",
+  "category": "travel-planning",
+  "description": "Check China's entry requirements before visiting Sichuan. Learn how to verify visa-free eligibility, tourist visas, transit rules and the online arrival card.",
+  "image": "",
+  "date": "2026-12-23",
+  "status": "published"
+}
 ]
