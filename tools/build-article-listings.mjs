@@ -1,4 +1,4 @@
-﻿import fs from 'node:fs';
+import fs from 'node:fs';
 import path from 'node:path';
 
 const root = process.cwd();
@@ -68,7 +68,7 @@ function sortArticles(items) {
 }
 
 function createCard(article) {
-  const category = escapeHtml(categoryName(article.category));
+  const category = categoryName(article.category);
   const title = escapeHtml(article.title);
   const url = escapeHtml(article.url);
   const description = escapeHtml(article.description || '');

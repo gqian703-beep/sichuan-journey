@@ -1,66 +1,78 @@
 ﻿param(
     [Parameter(Mandatory=$true)]
-    [string[]]$Files,
+    [string]$ArticleFile,
 
-    [string]$Message = "Publish travel article"
+    [Parameter(Mandatory=$true)]
+    [string]$Date
 )
 
 $ErrorActionPreference = "Stop"
-
-# 1. Repository and branch checks
-$repoRoot = Split-Path -Parent $PSScriptRoot
+$repoRoot = (Resolve-Path (Split-Path -Parent $PSScriptRoot)).Path
 Set-Location $repoRoot
 
 Write-Host "`n========== REPOSITORY CHECK ==========" -ForegroundColor Cyan
 
 $branch = git branch --show-current
 if ($LASTEXITCODE -ne 0 -or $branch -ne "master") {
-    throw "当前分支不是 master，停止发布。"
+    throw "当前分支不是 master，停止。"
 }
 
-# Prevent accidentally mixing previously staged changes
 git diff --cached --quiet
 if ($LASTEXITCODE -ne 0) {
-    throw "Git 暂存区已有其他文件。请先处理已有暂存内容，再运行发布脚本。"
+    throw "Git 暂存区不为空，停止。"
 }
 
-# 2. Check specified files
-Write-Host "`n========== INPUT FILE CHECK ==========" -ForegroundColor Cyan
-
-foreach ($file in $Files) {
-    if (-not (Test-Path -LiteralPath $file -PathType Leaf)) {
-        throw "指定文件不存在：$file"
-    }
-
-    Write-Host "PASS: $file" -ForegroundColor Green
+if ([string]::IsNullOrWhiteSpace($Date)) {
+    throw "必须提供文章发布日期，格式 YYYY-MM-DD。"
 }
 
-# 3. Check merge conflicts
-$conflicts = git diff --name-only --diff-filter=U
-if ($LASTEXITCODE -ne 0) {
-    throw "Git 冲突检查失败。"
-}
-if ($conflicts) {
-    throw "发现未解决的 Git 合并冲突，停止发布。"
+if (!(Test-Path -LiteralPath $ArticleFile -PathType Leaf)) {
+    throw "文章文件不存在：$ArticleFile"
 }
 
-# 4. Automatically synchronize all article listings
-Write-Host "`n========== SYNCHRONIZE ARTICLE LISTINGS ==========" -ForegroundColor Cyan
+$ArticleFile = (Resolve-Path -LiteralPath $ArticleFile).Path
+$repoPrefix = $repoRoot.TrimEnd('\') + '\'
 
-node ".\tools\build-article-listings.mjs"
-if ($LASTEXITCODE -ne 0) {
-    throw "文章列表同步失败，停止发布。"
+if (!$ArticleFile.StartsWith(
+    $repoPrefix,
+    [System.StringComparison]::OrdinalIgnoreCase
+)) {
+    throw "文章文件必须位于当前项目目录内。"
 }
 
-# 5. Build website
-Write-Host "`n========== ASTRO BUILD CHECK ==========" -ForegroundColor Cyan
+# Compatible with Windows PowerShell 5.1.
+$relativeArticle = $ArticleFile.Substring($repoPrefix.Length)
+$parts = $relativeArticle -split '[\\/]'
 
-npm run build
-if ($LASTEXITCODE -ne 0) {
-    throw "网站构建失败，停止发布。"
+if (
+    $parts.Count -ne 5 -or
+    $parts[0] -ne "public" -or
+    $parts[1] -ne "travel-articles" -or
+    $parts[4] -ne "index.html"
+) {
+    throw "文章路径必须是 public/travel-articles/<category>/<slug>/index.html"
 }
 
-# 6. Prepare all 11 generated listing pages
+$category = $parts[2]
+$slug = $parts[3]
+$url = "/travel-articles/$category/$slug/"
+
+$allowedCategories = @(
+    "itineraries",
+    "seasonal-travel",
+    "travel-planning",
+    "culture-history",
+    "food-culture"
+)
+
+if ($allowedCategories -notcontains $category) {
+    throw "未知文章分类：$category"
+}
+
+if ($slug -notmatch '^[a-z0-9]+(?:-[a-z0-9]+)*$') {
+    throw "文章 slug 必须使用小写字母、数字和连字符。"
+}
+
 $listingFiles = @(
     "public\travel-articles\index.html",
     "public\travel-articles\itineraries\index.html",
@@ -75,60 +87,86 @@ $listingFiles = @(
     "public\travel-articles\food-culture\all\index.html"
 )
 
-foreach ($file in $listingFiles) {
-    if (-not (Test-Path -LiteralPath $file -PathType Leaf)) {
-        throw "生成的列表页面不存在：$file"
+$dataFile = "public\data\articles.json"
+
+# Snapshot existing local work before changing anything.
+$snapshots = @{}
+
+foreach ($file in (@($dataFile) + $listingFiles)) {
+    if (!(Test-Path -LiteralPath $file -PathType Leaf)) {
+        throw "必要文件不存在：$file"
     }
+
+    $fullPath = Join-Path $repoRoot $file
+    $snapshots[$file] = [System.IO.File]::ReadAllBytes($fullPath)
 }
 
-# 7. Stage only specified files and generated listing pages
-Write-Host "`n========== STAGE FILES ==========" -ForegroundColor Cyan
+try {
+    Write-Host "`n========== REGISTER ARTICLE ==========" -ForegroundColor Cyan
 
-$stageFiles = @($Files) + @($listingFiles)
-$stageFiles = @($stageFiles | Select-Object -Unique)
+    node ".\tools\register-article.mjs" `
+        --file $ArticleFile `
+        --date $Date
 
-git add -- $stageFiles
-if ($LASTEXITCODE -ne 0) {
-    throw "Git 暂存失败。"
-}
-
-Write-Host "`n========== FILES TO BE COMMITTED ==========" -ForegroundColor Cyan
-git diff --cached --name-only
-
-if ($LASTEXITCODE -ne 0) {
-    throw "无法读取暂存文件清单。"
-}
-
-Write-Host "`n========== CONFIRM PUBLISH ==========" -ForegroundColor Yellow
-Write-Host "只有输入 YES 才会提交并推送到 GitHub。" -ForegroundColor Yellow
-
-$confirmation = Read-Host "输入 YES 确认发布，其他输入取消"
-
-if ($confirmation -cne "YES") {
-    git restore --staged -- $stageFiles
     if ($LASTEXITCODE -ne 0) {
-        throw "取消发布后，撤销暂存操作失败。请检查 Git 状态。"
+        throw "文章登记失败。"
     }
 
-    Write-Host "已取消发布。没有提交或推送。" -ForegroundColor Yellow
-    exit 0
+    Write-Host "`n========== GENERATE ARTICLE LISTINGS ==========" -ForegroundColor Cyan
+
+    node ".\tools\build-article-listings.mjs"
+
+    if ($LASTEXITCODE -ne 0) {
+        throw "列表生成失败。"
+    }
+
+    # Restore all unrelated category pages exactly as they were.
+    foreach ($file in $listingFiles) {
+        $normalized = $file.Replace('\','/')
+        $isMain = $normalized -eq "public/travel-articles/index.html"
+        $isTargetCategory = $normalized -like "public/travel-articles/$category/*"
+
+        if (!$isMain -and !$isTargetCategory) {
+            [System.IO.File]::WriteAllBytes(
+                (Join-Path $repoRoot $file),
+                $snapshots[$file]
+            )
+        }
+    }
+
+    Write-Host "`n========== VERIFY ARTICLE REGISTRATION ==========" -ForegroundColor Cyan
+
+
+    & node ".\tools\verify-article-registration.mjs" $category $slug $Date
+
+    if ($LASTEXITCODE -ne 0) {
+        throw "文章登记验证失败。"
+    }
+    Write-Host "`n========== ASTRO BUILD ==========" -ForegroundColor Cyan
+
+    npm run build
+
+    if ($LASTEXITCODE -ne 0) {
+        throw "Astro build failed."
+    }
+
+    Write-Host "`nLOCAL ARTICLE SYNC PASSED." -ForegroundColor Green
+    Write-Host "Category: $category"
+    Write-Host "Slug: $slug"
+    Write-Host "Date: $Date"
+    Write-Host "Article URL: $url"
+    Write-Host "没有执行 Git add、commit、push 或部署。" -ForegroundColor Green
 }
+catch {
+    Write-Host "`nERROR: $($_.Exception.Message)" -ForegroundColor Red
+    Write-Host "正在恢复本次运行前的 JSON 和列表文件..." -ForegroundColor Yellow
 
-# 8. Commit
-Write-Host "`n========== GIT COMMIT ==========" -ForegroundColor Cyan
+    foreach ($file in $snapshots.Keys) {
+        [System.IO.File]::WriteAllBytes(
+            (Join-Path $repoRoot $file),
+            $snapshots[$file]
+        )
+    }
 
-git commit -m $Message
-if ($LASTEXITCODE -ne 0) {
-    throw "Git commit 失败。"
+    throw "自动发布准备失败；本次 JSON 和列表文件已恢复。文章 HTML 未修改。"
 }
-
-# 9. Push
-Write-Host "`n========== GIT PUSH ==========" -ForegroundColor Cyan
-
-git push origin master
-if ($LASTEXITCODE -ne 0) {
-    throw "Git push 失败。请检查网络和远程仓库状态。"
-}
-
-Write-Host "`nPUBLISH COMPLETED." -ForegroundColor Green
-Write-Host "文章列表、栏目页面和网站构建均已完成检查。" -ForegroundColor Green
